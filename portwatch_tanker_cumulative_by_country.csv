@@ -278,13 +278,13 @@ Albania,336,110.0,146.0,176.0
 Albania,337,110.0,146.0,177.0
 Albania,338,110.0,147.0,177.0
 Albania,339,111.0,147.0,177.0
-Albania,340,111.0,147.0,
-Albania,341,112.0,147.0,
-Albania,342,113.0,147.0,
-Albania,343,113.0,147.0,
-Albania,344,114.0,147.0,
-Albania,345,114.0,147.0,
-Albania,346,114.0,148.0,
+Albania,340,111.0,147.0,179.0
+Albania,341,112.0,147.0,181.0
+Albania,342,113.0,147.0,182.0
+Albania,343,113.0,147.0,183.0
+Albania,344,114.0,147.0,184.0
+Albania,345,114.0,147.0,185.0
+Albania,346,114.0,148.0,186.0
 Albania,347,114.0,148.0,
 Albania,348,114.0,148.0,
 Albania,349,114.0,148.0,
@@ -584,13 +584,13 @@ Algeria,336,1375.0,1319.0,1554.0
 Algeria,337,1380.0,1321.0,1558.0
 Algeria,338,1385.0,1323.0,1565.0
 Algeria,339,1388.0,1323.0,1568.0
-Algeria,340,1398.0,1324.0,
-Algeria,341,1402.0,1336.0,
-Algeria,342,1405.0,1341.0,
-Algeria,343,1408.0,1344.0,
-Algeria,344,1413.0,1348.0,
-Algeria,345,1417.0,1351.0,
-Algeria,346,1422.0,1357.0,
+Algeria,340,1398.0,1324.0,1575.0
+Algeria,341,1402.0,1336.0,1580.0
+Algeria,342,1405.0,1341.0,1585.0
+Algeria,343,1408.0,1344.0,1588.0
+Algeria,344,1413.0,1348.0,1592.0
+Algeria,345,1417.0,1351.0,1597.0
+Algeria,346,1422.0,1357.0,1602.0
 Algeria,347,1428.0,1362.0,
 Algeria,348,1431.0,1365.0,
 Algeria,349,1437.0,1370.0,
@@ -890,13 +890,13 @@ American Samoa,336,23.0,17.0,20.0
 American Samoa,337,23.0,18.0,20.0
 American Samoa,338,23.0,18.0,20.0
 American Samoa,339,23.0,18.0,20.0
-American Samoa,340,23.0,18.0,
-American Samoa,341,23.0,18.0,
-American Samoa,342,23.0,18.0,
-American Samoa,343,23.0,18.0,
-American Samoa,344,23.0,19.0,
-American Samoa,345,23.0,19.0,
-American Samoa,346,23.0,19.0,
+American Samoa,340,23.0,18.0,20.0
+American Samoa,341,23.0,18.0,20.0
+American Samoa,342,23.0,18.0,20.0
+American Samoa,343,23.0,18.0,20.0
+American Samoa,344,23.0,19.0,20.0
+American Samoa,345,23.0,19.0,20.0
+American Samoa,346,23.0,19.0,20.0
 American Samoa,347,23.0,19.0,
 American Samoa,348,23.0,19.0,
 American Samoa,349,23.0,19.0,
@@ -1196,13 +1196,13 @@ Angola,336,918.0,958.0,867.0
 Angola,337,923.0,961.0,870.0
 Angola,338,927.0,962.0,875.0
 Angola,339,928.0,968.0,878.0
-Angola,340,931.0,969.0,
-Angola,341,932.0,975.0,
-Angola,342,935.0,976.0,
-Angola,343,941.0,981.0,
-Angola,344,944.0,984.0,
-Angola,345,947.0,986.0,
-Angola,346,948.0,988.0,
+Angola,340,931.0,969.0,881.0
+Angola,341,932.0,975.0,882.0
+Angola,342,935.0,976.0,884.0
+Angola,343,941.0,981.0,887.0
+Angola,344,944.0,984.0,890.0
+Angola,345,947.0,986.0,894.0
+Angola,346,948.0,988.0,896.0
 Angola,347,955.0,989.0,
 Angola,348,957.0,994.0,
 Angola,349,961.0,998.0,
@@ -1502,13 +1502,13 @@ Anguilla,336,47.0,48.0,40.0
 Anguilla,337,47.0,48.0,40.0
 Anguilla,338,47.0,48.0,41.0
 Anguilla,339,47.0,49.0,41.0
-Anguilla,340,47.0,49.0,
-Anguilla,341,47.0,49.0,
-Anguilla,342,47.0,49.0,
-Anguilla,343,47.0,49.0,
-Anguilla,344,48.0,49.0,
-Anguilla,345,48.0,49.0,
-Anguilla,346,48.0,49.0,
+Anguilla,340,47.0,49.0,41.0
+Anguilla,341,47.0,49.0,41.0
+Anguilla,342,47.0,49.0,41.0
+Anguilla,343,47.0,49.0,42.0
+Anguilla,344,48.0,49.0,42.0
+Anguilla,345,48.0,49.0,43.0
+Anguilla,346,48.0,49.0,43.0
 Anguilla,347,48.0,49.0,
 Anguilla,348,49.0,50.0,
 Anguilla,349,49.0,50.0,
@@ -1808,13 +1808,13 @@ Antigua and Barbuda,336,135.0,89.0,40.0
 Antigua and Barbuda,337,135.0,89.0,40.0
 Antigua and Barbuda,338,135.0,89.0,40.0
 Antigua and Barbuda,339,136.0,89.0,40.0
-Antigua and Barbuda,340,136.0,89.0,
-Antigua and Barbuda,341,136.0,89.0,
-Antigua and Barbuda,342,138.0,89.0,
-Antigua and Barbuda,343,138.0,91.0,
-Antigua and Barbuda,344,139.0,92.0,
-Antigua and Barbuda,345,140.0,92.0,
-Antigua and Barbuda,346,140.0,92.0,
+Antigua and Barbuda,340,136.0,89.0,40.0
+Antigua and Barbuda,341,136.0,89.0,40.0
+Antigua and Barbuda,342,138.0,89.0,40.0
+Antigua and Barbuda,343,138.0,91.0,40.0
+Antigua and Barbuda,344,139.0,92.0,40.0
+Antigua and Barbuda,345,140.0,92.0,40.0
+Antigua and Barbuda,346,140.0,92.0,40.0
 Antigua and Barbuda,347,140.0,93.0,
 Antigua and Barbuda,348,141.0,93.0,
 Antigua and Barbuda,349,141.0,94.0,
@@ -2114,13 +2114,13 @@ Argentina,336,2653.0,2514.0,2614.0
 Argentina,337,2669.0,2526.0,2621.0
 Argentina,338,2678.0,2539.0,2628.0
 Argentina,339,2681.0,2548.0,2635.0
-Argentina,340,2695.0,2554.0,
-Argentina,341,2703.0,2562.0,
-Argentina,342,2712.0,2575.0,
-Argentina,343,2722.0,2580.0,
-Argentina,344,2732.0,2585.0,
-Argentina,345,2738.0,2592.0,
-Argentina,346,2748.0,2601.0,
+Argentina,340,2695.0,2554.0,2649.0
+Argentina,341,2703.0,2562.0,2659.0
+Argentina,342,2712.0,2575.0,2664.0
+Argentina,343,2722.0,2580.0,2680.0
+Argentina,344,2732.0,2585.0,2689.0
+Argentina,345,2738.0,2592.0,2699.0
+Argentina,346,2748.0,2601.0,2706.0
 Argentina,347,2759.0,2609.0,
 Argentina,348,2767.0,2618.0,
 Argentina,349,2778.0,2625.0,
@@ -2420,13 +2420,13 @@ Aruba,336,27.0,32.0,42.0
 Aruba,337,27.0,32.0,42.0
 Aruba,338,27.0,32.0,43.0
 Aruba,339,27.0,32.0,44.0
-Aruba,340,27.0,32.0,
-Aruba,341,27.0,32.0,
-Aruba,342,27.0,32.0,
-Aruba,343,28.0,32.0,
-Aruba,344,28.0,33.0,
-Aruba,345,28.0,33.0,
-Aruba,346,28.0,34.0,
+Aruba,340,27.0,32.0,44.0
+Aruba,341,27.0,32.0,46.0
+Aruba,342,27.0,32.0,46.0
+Aruba,343,28.0,32.0,46.0
+Aruba,344,28.0,33.0,47.0
+Aruba,345,28.0,33.0,47.0
+Aruba,346,28.0,34.0,47.0
 Aruba,347,29.0,34.0,
 Aruba,348,30.0,34.0,
 Aruba,349,30.0,34.0,
@@ -2726,13 +2726,13 @@ Australia,336,3234.0,3258.0,3196.0
 Australia,337,3248.0,3275.0,3207.0
 Australia,338,3258.0,3289.0,3222.0
 Australia,339,3269.0,3304.0,3235.0
-Australia,340,3280.0,3319.0,
-Australia,341,3294.0,3330.0,
-Australia,342,3308.0,3345.0,
-Australia,343,3316.0,3357.0,
-Australia,344,3332.0,3370.0,
-Australia,345,3343.0,3387.0,
-Australia,346,3357.0,3401.0,
+Australia,340,3280.0,3319.0,3244.0
+Australia,341,3294.0,3330.0,3249.0
+Australia,342,3308.0,3345.0,3263.0
+Australia,343,3316.0,3357.0,3270.0
+Australia,344,3332.0,3370.0,3281.0
+Australia,345,3343.0,3387.0,3291.0
+Australia,346,3357.0,3401.0,3309.0
 Australia,347,3366.0,3412.0,
 Australia,348,3382.0,3423.0,
 Australia,349,3391.0,3430.0,
@@ -3032,13 +3032,13 @@ Azerbaijan,336,576.0,580.0,699.0
 Azerbaijan,337,578.0,585.0,700.0
 Azerbaijan,338,579.0,586.0,703.0
 Azerbaijan,339,579.0,590.0,704.0
-Azerbaijan,340,582.0,593.0,
-Azerbaijan,341,582.0,596.0,
-Azerbaijan,342,584.0,599.0,
-Azerbaijan,343,584.0,601.0,
-Azerbaijan,344,586.0,602.0,
-Azerbaijan,345,588.0,602.0,
-Azerbaijan,346,589.0,605.0,
+Azerbaijan,340,582.0,593.0,705.0
+Azerbaijan,341,582.0,596.0,708.0
+Azerbaijan,342,584.0,599.0,713.0
+Azerbaijan,343,584.0,601.0,716.0
+Azerbaijan,344,586.0,602.0,717.0
+Azerbaijan,345,588.0,602.0,720.0
+Azerbaijan,346,589.0,605.0,723.0
 Azerbaijan,347,591.0,610.0,
 Azerbaijan,348,593.0,611.0,
 Azerbaijan,349,593.0,611.0,
@@ -3338,13 +3338,13 @@ Bahrain,336,414.0,412.0,114.0
 Bahrain,337,415.0,415.0,115.0
 Bahrain,338,418.0,416.0,115.0
 Bahrain,339,420.0,416.0,115.0
-Bahrain,340,421.0,419.0,
-Bahrain,341,422.0,420.0,
-Bahrain,342,425.0,422.0,
-Bahrain,343,425.0,423.0,
-Bahrain,344,429.0,426.0,
-Bahrain,345,430.0,427.0,
-Bahrain,346,431.0,430.0,
+Bahrain,340,421.0,419.0,116.0
+Bahrain,341,422.0,420.0,117.0
+Bahrain,342,425.0,422.0,117.0
+Bahrain,343,425.0,423.0,118.0
+Bahrain,344,429.0,426.0,118.0
+Bahrain,345,430.0,427.0,118.0
+Bahrain,346,431.0,430.0,118.0
 Bahrain,347,433.0,431.0,
 Bahrain,348,434.0,431.0,
 Bahrain,349,436.0,432.0,
@@ -3644,13 +3644,13 @@ Bangladesh,336,552.0,478.0,572.0
 Bangladesh,337,552.0,480.0,576.0
 Bangladesh,338,556.0,480.0,577.0
 Bangladesh,339,556.0,483.0,579.0
-Bangladesh,340,556.0,484.0,
-Bangladesh,341,561.0,485.0,
-Bangladesh,342,564.0,489.0,
-Bangladesh,343,565.0,492.0,
-Bangladesh,344,565.0,493.0,
-Bangladesh,345,568.0,494.0,
-Bangladesh,346,568.0,494.0,
+Bangladesh,340,556.0,484.0,583.0
+Bangladesh,341,561.0,485.0,586.0
+Bangladesh,342,564.0,489.0,587.0
+Bangladesh,343,565.0,492.0,588.0
+Bangladesh,344,565.0,493.0,590.0
+Bangladesh,345,568.0,494.0,591.0
+Bangladesh,346,568.0,494.0,594.0
 Bangladesh,347,570.0,496.0,
 Bangladesh,348,573.0,497.0,
 Bangladesh,349,574.0,498.0,
@@ -3950,13 +3950,13 @@ Barbados,336,85.0,79.0,91.0
 Barbados,337,86.0,79.0,91.0
 Barbados,338,86.0,80.0,92.0
 Barbados,339,87.0,80.0,92.0
-Barbados,340,87.0,81.0,
-Barbados,341,88.0,81.0,
-Barbados,342,88.0,81.0,
-Barbados,343,89.0,81.0,
-Barbados,344,90.0,82.0,
-Barbados,345,90.0,83.0,
-Barbados,346,90.0,84.0,
+Barbados,340,87.0,81.0,92.0
+Barbados,341,88.0,81.0,93.0
+Barbados,342,88.0,81.0,93.0
+Barbados,343,89.0,81.0,93.0
+Barbados,344,90.0,82.0,93.0
+Barbados,345,90.0,83.0,93.0
+Barbados,346,90.0,84.0,94.0
 Barbados,347,91.0,84.0,
 Barbados,348,91.0,85.0,
 Barbados,349,91.0,85.0,
@@ -4254,15 +4254,15 @@ Belgium,334,12603.0,11443.0,11122.0
 Belgium,335,12649.0,11479.0,11166.0
 Belgium,336,12688.0,11498.0,11203.0
 Belgium,337,12732.0,11553.0,11245.0
-Belgium,338,12784.0,11605.0,11283.0
-Belgium,339,12825.0,11643.0,11323.0
-Belgium,340,12862.0,11685.0,
-Belgium,341,12907.0,11739.0,
-Belgium,342,12955.0,11778.0,
-Belgium,343,12988.0,11810.0,
-Belgium,344,13024.0,11854.0,
-Belgium,345,13072.0,11918.0,
-Belgium,346,13118.0,11957.0,
+Belgium,338,12784.0,11605.0,11284.0
+Belgium,339,12825.0,11643.0,11324.0
+Belgium,340,12862.0,11685.0,11364.0
+Belgium,341,12907.0,11739.0,11410.0
+Belgium,342,12955.0,11778.0,11443.0
+Belgium,343,12988.0,11810.0,11486.0
+Belgium,344,13024.0,11854.0,11526.0
+Belgium,345,13072.0,11918.0,11574.0
+Belgium,346,13118.0,11957.0,11625.0
 Belgium,347,13170.0,12002.0,
 Belgium,348,13203.0,12056.0,
 Belgium,349,13239.0,12103.0,
@@ -4562,13 +4562,13 @@ Belize,336,41.0,42.0,42.0
 Belize,337,41.0,42.0,42.0
 Belize,338,41.0,42.0,42.0
 Belize,339,42.0,42.0,42.0
-Belize,340,42.0,42.0,
-Belize,341,42.0,42.0,
-Belize,342,42.0,42.0,
-Belize,343,42.0,43.0,
-Belize,344,42.0,43.0,
-Belize,345,43.0,43.0,
-Belize,346,43.0,43.0,
+Belize,340,42.0,42.0,42.0
+Belize,341,42.0,42.0,43.0
+Belize,342,42.0,42.0,43.0
+Belize,343,42.0,43.0,43.0
+Belize,344,42.0,43.0,43.0
+Belize,345,43.0,43.0,43.0
+Belize,346,43.0,43.0,43.0
 Belize,347,43.0,43.0,
 Belize,348,43.0,43.0,
 Belize,349,43.0,43.0,
@@ -4868,13 +4868,13 @@ Benin,336,73.0,90.0,106.0
 Benin,337,73.0,90.0,108.0
 Benin,338,73.0,90.0,108.0
 Benin,339,73.0,90.0,108.0
-Benin,340,73.0,91.0,
-Benin,341,73.0,91.0,
-Benin,342,73.0,91.0,
-Benin,343,73.0,92.0,
-Benin,344,73.0,92.0,
-Benin,345,73.0,92.0,
-Benin,346,74.0,92.0,
+Benin,340,73.0,91.0,108.0
+Benin,341,73.0,91.0,108.0
+Benin,342,73.0,91.0,108.0
+Benin,343,73.0,92.0,108.0
+Benin,344,73.0,92.0,108.0
+Benin,345,73.0,92.0,108.0
+Benin,346,74.0,92.0,108.0
 Benin,347,74.0,92.0,
 Benin,348,74.0,92.0,
 Benin,349,74.0,92.0,
@@ -5174,13 +5174,13 @@ Benin,366,81.0,97.0,
 "Bonaire,  Saint Eustatius and Saba",337,289.0,252.0,268.0
 "Bonaire,  Saint Eustatius and Saba",338,289.0,254.0,269.0
 "Bonaire,  Saint Eustatius and Saba",339,290.0,256.0,270.0
-"Bonaire,  Saint Eustatius and Saba",340,291.0,258.0,
-"Bonaire,  Saint Eustatius and Saba",341,291.0,259.0,
-"Bonaire,  Saint Eustatius and Saba",342,292.0,259.0,
-"Bonaire,  Saint Eustatius and Saba",343,293.0,259.0,
-"Bonaire,  Saint Eustatius and Saba",344,293.0,260.0,
-"Bonaire,  Saint Eustatius and Saba",345,293.0,260.0,
-"Bonaire,  Saint Eustatius and Saba",346,294.0,260.0,
+"Bonaire,  Saint Eustatius and Saba",340,291.0,258.0,270.0
+"Bonaire,  Saint Eustatius and Saba",341,291.0,259.0,270.0
+"Bonaire,  Saint Eustatius and Saba",342,292.0,259.0,270.0
+"Bonaire,  Saint Eustatius and Saba",343,293.0,259.0,270.0
+"Bonaire,  Saint Eustatius and Saba",344,293.0,260.0,271.0
+"Bonaire,  Saint Eustatius and Saba",345,293.0,260.0,272.0
+"Bonaire,  Saint Eustatius and Saba",346,294.0,260.0,272.0
 "Bonaire,  Saint Eustatius and Saba",347,294.0,260.0,
 "Bonaire,  Saint Eustatius and Saba",348,296.0,260.0,
 "Bonaire,  Saint Eustatius and Saba",349,297.0,262.0,
@@ -5479,14 +5479,14 @@ Brazil,335,7283.0,6708.0,7171.0
 Brazil,336,7309.0,6713.0,7191.0
 Brazil,337,7330.0,6742.0,7218.0
 Brazil,338,7356.0,6767.0,7251.0
-Brazil,339,7379.0,6788.0,7282.0
-Brazil,340,7404.0,6810.0,
-Brazil,341,7432.0,6837.0,
-Brazil,342,7453.0,6863.0,
-Brazil,343,7480.0,6886.0,
-Brazil,344,7509.0,6904.0,
-Brazil,345,7534.0,6931.0,
-Brazil,346,7557.0,6961.0,
+Brazil,339,7379.0,6788.0,7283.0
+Brazil,340,7404.0,6810.0,7310.0
+Brazil,341,7432.0,6837.0,7333.0
+Brazil,342,7453.0,6863.0,7361.0
+Brazil,343,7480.0,6886.0,7385.0
+Brazil,344,7509.0,6904.0,7407.0
+Brazil,345,7534.0,6931.0,7434.0
+Brazil,346,7557.0,6961.0,7465.0
 Brazil,347,7586.0,6983.0,
 Brazil,348,7613.0,7012.0,
 Brazil,349,7641.0,7035.0,
@@ -5786,13 +5786,13 @@ British Virgin Islands,336,32.0,20.0,40.0
 British Virgin Islands,337,32.0,20.0,40.0
 British Virgin Islands,338,32.0,20.0,40.0
 British Virgin Islands,339,32.0,20.0,41.0
-British Virgin Islands,340,32.0,20.0,
-British Virgin Islands,341,32.0,20.0,
-British Virgin Islands,342,32.0,20.0,
-British Virgin Islands,343,32.0,20.0,
-British Virgin Islands,344,32.0,20.0,
-British Virgin Islands,345,32.0,21.0,
-British Virgin Islands,346,32.0,21.0,
+British Virgin Islands,340,32.0,20.0,41.0
+British Virgin Islands,341,32.0,20.0,41.0
+British Virgin Islands,342,32.0,20.0,42.0
+British Virgin Islands,343,32.0,20.0,42.0
+British Virgin Islands,344,32.0,20.0,42.0
+British Virgin Islands,345,32.0,21.0,42.0
+British Virgin Islands,346,32.0,21.0,42.0
 British Virgin Islands,347,32.0,22.0,
 British Virgin Islands,348,33.0,22.0,
 British Virgin Islands,349,33.0,22.0,
@@ -6092,13 +6092,13 @@ Brunei Darussalam,336,344.0,369.0,416.0
 Brunei Darussalam,337,345.0,371.0,417.0
 Brunei Darussalam,338,345.0,372.0,418.0
 Brunei Darussalam,339,347.0,373.0,420.0
-Brunei Darussalam,340,350.0,375.0,
-Brunei Darussalam,341,351.0,376.0,
-Brunei Darussalam,342,352.0,377.0,
-Brunei Darussalam,343,353.0,380.0,
-Brunei Darussalam,344,357.0,380.0,
-Brunei Darussalam,345,359.0,382.0,
-Brunei Darussalam,346,361.0,382.0,
+Brunei Darussalam,340,350.0,375.0,420.0
+Brunei Darussalam,341,351.0,376.0,421.0
+Brunei Darussalam,342,352.0,377.0,424.0
+Brunei Darussalam,343,353.0,380.0,425.0
+Brunei Darussalam,344,357.0,380.0,425.0
+Brunei Darussalam,345,359.0,382.0,426.0
+Brunei Darussalam,346,361.0,382.0,426.0
 Brunei Darussalam,347,362.0,383.0,
 Brunei Darussalam,348,363.0,386.0,
 Brunei Darussalam,349,365.0,387.0,
@@ -6398,13 +6398,13 @@ Bulgaria,336,465.0,344.0,406.0
 Bulgaria,337,468.0,345.0,407.0
 Bulgaria,338,469.0,346.0,409.0
 Bulgaria,339,472.0,347.0,412.0
-Bulgaria,340,472.0,349.0,
-Bulgaria,341,475.0,351.0,
-Bulgaria,342,476.0,352.0,
-Bulgaria,343,476.0,352.0,
-Bulgaria,344,477.0,353.0,
-Bulgaria,345,478.0,354.0,
-Bulgaria,346,480.0,357.0,
+Bulgaria,340,472.0,349.0,413.0
+Bulgaria,341,475.0,351.0,415.0
+Bulgaria,342,476.0,352.0,418.0
+Bulgaria,343,476.0,352.0,420.0
+Bulgaria,344,477.0,353.0,421.0
+Bulgaria,345,478.0,354.0,422.0
+Bulgaria,346,480.0,357.0,424.0
 Bulgaria,347,480.0,357.0,
 Bulgaria,348,484.0,358.0,
 Bulgaria,349,486.0,359.0,
@@ -6704,13 +6704,13 @@ Cabo Verde,336,403.0,409.0,299.0
 Cabo Verde,337,405.0,411.0,301.0
 Cabo Verde,338,405.0,412.0,301.0
 Cabo Verde,339,406.0,414.0,304.0
-Cabo Verde,340,407.0,414.0,
-Cabo Verde,341,409.0,417.0,
-Cabo Verde,342,413.0,418.0,
-Cabo Verde,343,415.0,418.0,
-Cabo Verde,344,417.0,419.0,
-Cabo Verde,345,417.0,420.0,
-Cabo Verde,346,419.0,421.0,
+Cabo Verde,340,407.0,414.0,305.0
+Cabo Verde,341,409.0,417.0,306.0
+Cabo Verde,342,413.0,418.0,306.0
+Cabo Verde,343,415.0,418.0,307.0
+Cabo Verde,344,417.0,419.0,308.0
+Cabo Verde,345,417.0,420.0,310.0
+Cabo Verde,346,419.0,421.0,311.0
 Cabo Verde,347,421.0,425.0,
 Cabo Verde,348,423.0,426.0,
 Cabo Verde,349,427.0,427.0,
@@ -7010,13 +7010,13 @@ Cambodia,336,107.0,132.0,182.0
 Cambodia,337,108.0,132.0,183.0
 Cambodia,338,110.0,133.0,183.0
 Cambodia,339,110.0,133.0,183.0
-Cambodia,340,110.0,133.0,
-Cambodia,341,110.0,134.0,
-Cambodia,342,111.0,134.0,
-Cambodia,343,112.0,135.0,
-Cambodia,344,112.0,135.0,
-Cambodia,345,112.0,135.0,
-Cambodia,346,112.0,135.0,
+Cambodia,340,110.0,133.0,184.0
+Cambodia,341,110.0,134.0,185.0
+Cambodia,342,111.0,134.0,186.0
+Cambodia,343,112.0,135.0,186.0
+Cambodia,344,112.0,135.0,186.0
+Cambodia,345,112.0,135.0,187.0
+Cambodia,346,112.0,135.0,187.0
 Cambodia,347,112.0,135.0,
 Cambodia,348,112.0,135.0,
 Cambodia,349,112.0,135.0,
@@ -7316,13 +7316,13 @@ Cameroon,336,287.0,285.0,288.0
 Cameroon,337,288.0,287.0,289.0
 Cameroon,338,289.0,288.0,290.0
 Cameroon,339,290.0,288.0,291.0
-Cameroon,340,290.0,291.0,
-Cameroon,341,291.0,291.0,
-Cameroon,342,293.0,291.0,
-Cameroon,343,296.0,291.0,
-Cameroon,344,296.0,292.0,
-Cameroon,345,298.0,292.0,
-Cameroon,346,298.0,294.0,
+Cameroon,340,290.0,291.0,294.0
+Cameroon,341,291.0,291.0,294.0
+Cameroon,342,293.0,291.0,295.0
+Cameroon,343,296.0,291.0,295.0
+Cameroon,344,296.0,292.0,297.0
+Cameroon,345,298.0,292.0,299.0
+Cameroon,346,298.0,294.0,301.0
 Cameroon,347,298.0,296.0,
 Cameroon,348,298.0,297.0,
 Cameroon,349,298.0,298.0,
@@ -7622,13 +7622,13 @@ Canada,336,2395.0,2585.0,2843.0
 Canada,337,2407.0,2604.0,2852.0
 Canada,338,2418.0,2613.0,2867.0
 Canada,339,2431.0,2623.0,2879.0
-Canada,340,2437.0,2632.0,
-Canada,341,2446.0,2636.0,
-Canada,342,2459.0,2644.0,
-Canada,343,2466.0,2656.0,
-Canada,344,2479.0,2664.0,
-Canada,345,2493.0,2672.0,
-Canada,346,2498.0,2680.0,
+Canada,340,2437.0,2632.0,2891.0
+Canada,341,2446.0,2636.0,2895.0
+Canada,342,2459.0,2644.0,2909.0
+Canada,343,2466.0,2656.0,2916.0
+Canada,344,2479.0,2664.0,2924.0
+Canada,345,2493.0,2672.0,2940.0
+Canada,346,2498.0,2680.0,2953.0
 Canada,347,2506.0,2691.0,
 Canada,348,2518.0,2702.0,
 Canada,349,2525.0,2714.0,
@@ -7928,13 +7928,13 @@ Cayman Islands,336,0.0,0.0,0.0
 Cayman Islands,337,0.0,0.0,0.0
 Cayman Islands,338,0.0,0.0,0.0
 Cayman Islands,339,0.0,0.0,0.0
-Cayman Islands,340,0.0,0.0,
-Cayman Islands,341,0.0,0.0,
-Cayman Islands,342,0.0,0.0,
-Cayman Islands,343,0.0,0.0,
-Cayman Islands,344,0.0,0.0,
-Cayman Islands,345,0.0,0.0,
-Cayman Islands,346,0.0,0.0,
+Cayman Islands,340,0.0,0.0,0.0
+Cayman Islands,341,0.0,0.0,0.0
+Cayman Islands,342,0.0,0.0,0.0
+Cayman Islands,343,0.0,0.0,0.0
+Cayman Islands,344,0.0,0.0,0.0
+Cayman Islands,345,0.0,0.0,0.0
+Cayman Islands,346,0.0,0.0,0.0
 Cayman Islands,347,0.0,0.0,
 Cayman Islands,348,0.0,0.0,
 Cayman Islands,349,0.0,0.0,
@@ -8234,13 +8234,13 @@ Chile,336,1359.0,1357.0,1266.0
 Chile,337,1362.0,1364.0,1271.0
 Chile,338,1373.0,1368.0,1274.0
 Chile,339,1375.0,1373.0,1279.0
-Chile,340,1382.0,1381.0,
-Chile,341,1386.0,1390.0,
-Chile,342,1392.0,1394.0,
-Chile,343,1396.0,1397.0,
-Chile,344,1403.0,1401.0,
-Chile,345,1405.0,1411.0,
-Chile,346,1409.0,1413.0,
+Chile,340,1382.0,1381.0,1283.0
+Chile,341,1386.0,1390.0,1290.0
+Chile,342,1392.0,1394.0,1294.0
+Chile,343,1396.0,1397.0,1301.0
+Chile,344,1403.0,1401.0,1306.0
+Chile,345,1405.0,1411.0,1308.0
+Chile,346,1409.0,1413.0,1316.0
 Chile,347,1416.0,1420.0,
 Chile,348,1424.0,1426.0,
 Chile,349,1429.0,1428.0,
@@ -8538,15 +8538,15 @@ China,334,52602.0,52571.0,42381.0
 China,335,52846.0,52737.0,42573.0
 China,336,53021.0,52895.0,42764.0
 China,337,53239.0,53100.0,42935.0
-China,338,53457.0,53275.0,43151.0
-China,339,53676.0,53516.0,43335.0
-China,340,53887.0,53690.0,
-China,341,54110.0,53877.0,
-China,342,54317.0,54050.0,
-China,343,54499.0,54240.0,
-China,344,54729.0,54414.0,
-China,345,54923.0,54608.0,
-China,346,55142.0,54757.0,
+China,338,53457.0,53275.0,43152.0
+China,339,53676.0,53516.0,43339.0
+China,340,53887.0,53690.0,43473.0
+China,341,54110.0,53877.0,43577.0
+China,342,54317.0,54050.0,43687.0
+China,343,54499.0,54240.0,43826.0
+China,344,54729.0,54414.0,44001.0
+China,345,54923.0,54608.0,44167.0
+China,346,55142.0,54757.0,44321.0
 China,347,55332.0,54938.0,
 China,348,55508.0,55088.0,
 China,349,55696.0,55256.0,
@@ -8846,13 +8846,13 @@ Colombia,336,938.0,1053.0,1078.0
 Colombia,337,941.0,1058.0,1078.0
 Colombia,338,946.0,1064.0,1084.0
 Colombia,339,949.0,1066.0,1086.0
-Colombia,340,950.0,1067.0,
-Colombia,341,954.0,1071.0,
-Colombia,342,960.0,1073.0,
-Colombia,343,964.0,1075.0,
-Colombia,344,970.0,1079.0,
-Colombia,345,974.0,1083.0,
-Colombia,346,978.0,1088.0,
+Colombia,340,950.0,1067.0,1088.0
+Colombia,341,954.0,1071.0,1092.0
+Colombia,342,960.0,1073.0,1098.0
+Colombia,343,964.0,1075.0,1103.0
+Colombia,344,970.0,1079.0,1106.0
+Colombia,345,974.0,1083.0,1108.0
+Colombia,346,978.0,1088.0,1115.0
 Colombia,347,981.0,1088.0,
 Colombia,348,987.0,1090.0,
 Colombia,349,989.0,1092.0,
@@ -9152,13 +9152,13 @@ Comoros,336,25.0,21.0,20.0
 Comoros,337,25.0,21.0,20.0
 Comoros,338,25.0,21.0,20.0
 Comoros,339,25.0,21.0,20.0
-Comoros,340,25.0,21.0,
-Comoros,341,25.0,21.0,
-Comoros,342,25.0,21.0,
-Comoros,343,25.0,21.0,
-Comoros,344,25.0,21.0,
-Comoros,345,25.0,21.0,
-Comoros,346,25.0,21.0,
+Comoros,340,25.0,21.0,20.0
+Comoros,341,25.0,21.0,20.0
+Comoros,342,25.0,21.0,20.0
+Comoros,343,25.0,21.0,20.0
+Comoros,344,25.0,21.0,20.0
+Comoros,345,25.0,21.0,20.0
+Comoros,346,25.0,21.0,20.0
 Comoros,347,25.0,21.0,
 Comoros,348,26.0,21.0,
 Comoros,349,26.0,21.0,
@@ -9458,13 +9458,13 @@ Cook Islands,336,13.0,10.0,21.0
 Cook Islands,337,13.0,10.0,21.0
 Cook Islands,338,13.0,10.0,21.0
 Cook Islands,339,14.0,10.0,21.0
-Cook Islands,340,14.0,10.0,
-Cook Islands,341,14.0,10.0,
-Cook Islands,342,14.0,10.0,
-Cook Islands,343,14.0,10.0,
-Cook Islands,344,14.0,10.0,
-Cook Islands,345,14.0,10.0,
-Cook Islands,346,14.0,10.0,
+Cook Islands,340,14.0,10.0,21.0
+Cook Islands,341,14.0,10.0,21.0
+Cook Islands,342,14.0,10.0,21.0
+Cook Islands,343,14.0,10.0,21.0
+Cook Islands,344,14.0,10.0,21.0
+Cook Islands,345,14.0,10.0,22.0
+Cook Islands,346,14.0,10.0,22.0
 Cook Islands,347,14.0,10.0,
 Cook Islands,348,14.0,10.0,
 Cook Islands,349,14.0,11.0,
@@ -9764,13 +9764,13 @@ Costa Rica,336,145.0,126.0,160.0
 Costa Rica,337,145.0,126.0,160.0
 Costa Rica,338,145.0,126.0,160.0
 Costa Rica,339,146.0,128.0,161.0
-Costa Rica,340,147.0,129.0,
-Costa Rica,341,149.0,130.0,
-Costa Rica,342,150.0,132.0,
-Costa Rica,343,151.0,132.0,
-Costa Rica,344,152.0,132.0,
-Costa Rica,345,152.0,133.0,
-Costa Rica,346,153.0,133.0,
+Costa Rica,340,147.0,129.0,162.0
+Costa Rica,341,149.0,130.0,162.0
+Costa Rica,342,150.0,132.0,162.0
+Costa Rica,343,151.0,132.0,163.0
+Costa Rica,344,152.0,132.0,163.0
+Costa Rica,345,152.0,133.0,165.0
+Costa Rica,346,153.0,133.0,166.0
 Costa Rica,347,153.0,133.0,
 Costa Rica,348,153.0,133.0,
 Costa Rica,349,154.0,134.0,
@@ -10070,13 +10070,13 @@ Croatia,336,259.0,201.0,425.0
 Croatia,337,261.0,202.0,427.0
 Croatia,338,262.0,203.0,430.0
 Croatia,339,263.0,203.0,430.0
-Croatia,340,264.0,204.0,
-Croatia,341,265.0,204.0,
-Croatia,342,265.0,204.0,
-Croatia,343,265.0,205.0,
-Croatia,344,265.0,205.0,
-Croatia,345,265.0,205.0,
-Croatia,346,267.0,207.0,
+Croatia,340,264.0,204.0,432.0
+Croatia,341,265.0,204.0,434.0
+Croatia,342,265.0,204.0,436.0
+Croatia,343,265.0,205.0,438.0
+Croatia,344,265.0,205.0,439.0
+Croatia,345,265.0,205.0,440.0
+Croatia,346,267.0,207.0,442.0
 Croatia,347,268.0,208.0,
 Croatia,348,268.0,209.0,
 Croatia,349,268.0,209.0,
@@ -10376,13 +10376,13 @@ Cuba,336,362.0,311.0,170.0
 Cuba,337,363.0,313.0,170.0
 Cuba,338,364.0,315.0,171.0
 Cuba,339,364.0,316.0,171.0
-Cuba,340,366.0,318.0,
-Cuba,341,366.0,319.0,
-Cuba,342,367.0,321.0,
-Cuba,343,368.0,321.0,
-Cuba,344,371.0,322.0,
-Cuba,345,371.0,322.0,
-Cuba,346,371.0,322.0,
+Cuba,340,366.0,318.0,171.0
+Cuba,341,366.0,319.0,171.0
+Cuba,342,367.0,321.0,171.0
+Cuba,343,368.0,321.0,171.0
+Cuba,344,371.0,322.0,171.0
+Cuba,345,371.0,322.0,171.0
+Cuba,346,371.0,322.0,171.0
 Cuba,347,372.0,322.0,
 Cuba,348,373.0,322.0,
 Cuba,349,373.0,322.0,
@@ -10682,13 +10682,13 @@ Curaçao,336,75.0,94.0,119.0
 Curaçao,337,75.0,95.0,119.0
 Curaçao,338,76.0,95.0,119.0
 Curaçao,339,77.0,95.0,119.0
-Curaçao,340,77.0,95.0,
-Curaçao,341,77.0,95.0,
-Curaçao,342,78.0,95.0,
-Curaçao,343,78.0,95.0,
-Curaçao,344,79.0,96.0,
-Curaçao,345,79.0,96.0,
-Curaçao,346,80.0,96.0,
+Curaçao,340,77.0,95.0,121.0
+Curaçao,341,77.0,95.0,122.0
+Curaçao,342,78.0,95.0,123.0
+Curaçao,343,78.0,95.0,125.0
+Curaçao,344,79.0,96.0,126.0
+Curaçao,345,79.0,96.0,128.0
+Curaçao,346,80.0,96.0,128.0
 Curaçao,347,81.0,96.0,
 Curaçao,348,81.0,96.0,
 Curaçao,349,81.0,97.0,
@@ -10988,13 +10988,13 @@ Cyprus,336,527.0,645.0,640.0
 Cyprus,337,529.0,649.0,640.0
 Cyprus,338,533.0,651.0,641.0
 Cyprus,339,535.0,655.0,644.0
-Cyprus,340,539.0,657.0,
-Cyprus,341,543.0,659.0,
-Cyprus,342,544.0,659.0,
-Cyprus,343,546.0,662.0,
-Cyprus,344,549.0,665.0,
-Cyprus,345,550.0,669.0,
-Cyprus,346,554.0,670.0,
+Cyprus,340,539.0,657.0,647.0
+Cyprus,341,543.0,659.0,650.0
+Cyprus,342,544.0,659.0,652.0
+Cyprus,343,546.0,662.0,653.0
+Cyprus,344,549.0,665.0,654.0
+Cyprus,345,550.0,669.0,654.0
+Cyprus,346,554.0,670.0,657.0
 Cyprus,347,554.0,673.0,
 Cyprus,348,555.0,673.0,
 Cyprus,349,556.0,675.0,
@@ -11294,13 +11294,13 @@ Côte d'Ivoire,336,246.0,214.0,190.0
 Côte d'Ivoire,337,248.0,214.0,191.0
 Côte d'Ivoire,338,248.0,215.0,191.0
 Côte d'Ivoire,339,249.0,218.0,193.0
-Côte d'Ivoire,340,250.0,218.0,
-Côte d'Ivoire,341,250.0,219.0,
-Côte d'Ivoire,342,250.0,220.0,
-Côte d'Ivoire,343,252.0,220.0,
-Côte d'Ivoire,344,253.0,221.0,
-Côte d'Ivoire,345,254.0,221.0,
-Côte d'Ivoire,346,256.0,221.0,
+Côte d'Ivoire,340,250.0,218.0,194.0
+Côte d'Ivoire,341,250.0,219.0,195.0
+Côte d'Ivoire,342,250.0,220.0,195.0
+Côte d'Ivoire,343,252.0,220.0,195.0
+Côte d'Ivoire,344,253.0,221.0,195.0
+Côte d'Ivoire,345,254.0,221.0,196.0
+Côte d'Ivoire,346,256.0,221.0,198.0
 Côte d'Ivoire,347,257.0,222.0,
 Côte d'Ivoire,348,257.0,222.0,
 Côte d'Ivoire,349,258.0,222.0,
@@ -11600,13 +11600,13 @@ Democratic Republic of the Congo,336,73.0,98.0,107.0
 Democratic Republic of the Congo,337,73.0,98.0,108.0
 Democratic Republic of the Congo,338,73.0,98.0,108.0
 Democratic Republic of the Congo,339,73.0,101.0,108.0
-Democratic Republic of the Congo,340,73.0,101.0,
-Democratic Republic of the Congo,341,75.0,101.0,
-Democratic Republic of the Congo,342,75.0,102.0,
-Democratic Republic of the Congo,343,75.0,102.0,
-Democratic Republic of the Congo,344,75.0,103.0,
-Democratic Republic of the Congo,345,75.0,104.0,
-Democratic Republic of the Congo,346,75.0,104.0,
+Democratic Republic of the Congo,340,73.0,101.0,108.0
+Democratic Republic of the Congo,341,75.0,101.0,109.0
+Democratic Republic of the Congo,342,75.0,102.0,109.0
+Democratic Republic of the Congo,343,75.0,102.0,110.0
+Democratic Republic of the Congo,344,75.0,103.0,110.0
+Democratic Republic of the Congo,345,75.0,104.0,110.0
+Democratic Republic of the Congo,346,75.0,104.0,111.0
 Democratic Republic of the Congo,347,75.0,105.0,
 Democratic Republic of the Congo,348,75.0,105.0,
 Democratic Republic of the Congo,349,75.0,105.0,
@@ -11906,13 +11906,13 @@ Denmark,336,2168.0,1989.0,2092.0
 Denmark,337,2175.0,1998.0,2102.0
 Denmark,338,2179.0,2003.0,2109.0
 Denmark,339,2186.0,2009.0,2116.0
-Denmark,340,2190.0,2017.0,
-Denmark,341,2202.0,2025.0,
-Denmark,342,2211.0,2032.0,
-Denmark,343,2218.0,2038.0,
-Denmark,344,2229.0,2046.0,
-Denmark,345,2239.0,2056.0,
-Denmark,346,2243.0,2060.0,
+Denmark,340,2190.0,2017.0,2123.0
+Denmark,341,2202.0,2025.0,2128.0
+Denmark,342,2211.0,2032.0,2139.0
+Denmark,343,2218.0,2038.0,2144.0
+Denmark,344,2229.0,2046.0,2152.0
+Denmark,345,2239.0,2056.0,2161.0
+Denmark,346,2243.0,2060.0,2171.0
 Denmark,347,2255.0,2070.0,
 Denmark,348,2265.0,2076.0,
 Denmark,349,2275.0,2084.0,
@@ -12212,13 +12212,13 @@ Djibouti,336,226.0,191.0,193.0
 Djibouti,337,227.0,191.0,193.0
 Djibouti,338,228.0,191.0,195.0
 Djibouti,339,228.0,192.0,195.0
-Djibouti,340,228.0,192.0,
-Djibouti,341,228.0,192.0,
-Djibouti,342,229.0,192.0,
-Djibouti,343,231.0,193.0,
-Djibouti,344,232.0,193.0,
-Djibouti,345,235.0,194.0,
-Djibouti,346,235.0,194.0,
+Djibouti,340,228.0,192.0,196.0
+Djibouti,341,228.0,192.0,196.0
+Djibouti,342,229.0,192.0,197.0
+Djibouti,343,231.0,193.0,197.0
+Djibouti,344,232.0,193.0,197.0
+Djibouti,345,235.0,194.0,197.0
+Djibouti,346,235.0,194.0,197.0
 Djibouti,347,237.0,194.0,
 Djibouti,348,238.0,194.0,
 Djibouti,349,239.0,194.0,
@@ -12518,13 +12518,13 @@ Dominica,336,58.0,59.0,53.0
 Dominica,337,58.0,59.0,53.0
 Dominica,338,58.0,60.0,53.0
 Dominica,339,58.0,60.0,53.0
-Dominica,340,60.0,60.0,
-Dominica,341,60.0,60.0,
-Dominica,342,60.0,60.0,
-Dominica,343,60.0,60.0,
-Dominica,344,60.0,60.0,
-Dominica,345,60.0,60.0,
-Dominica,346,60.0,60.0,
+Dominica,340,60.0,60.0,53.0
+Dominica,341,60.0,60.0,53.0
+Dominica,342,60.0,60.0,55.0
+Dominica,343,60.0,60.0,55.0
+Dominica,344,60.0,60.0,55.0
+Dominica,345,60.0,60.0,55.0
+Dominica,346,60.0,60.0,55.0
 Dominica,347,60.0,60.0,
 Dominica,348,60.0,60.0,
 Dominica,349,60.0,60.0,
@@ -12824,13 +12824,13 @@ Dominican Republic,336,412.0,389.0,466.0
 Dominican Republic,337,415.0,390.0,471.0
 Dominican Republic,338,415.0,391.0,474.0
 Dominican Republic,339,416.0,392.0,475.0
-Dominican Republic,340,417.0,392.0,
-Dominican Republic,341,418.0,393.0,
-Dominican Republic,342,418.0,396.0,
-Dominican Republic,343,419.0,396.0,
-Dominican Republic,344,419.0,396.0,
-Dominican Republic,345,420.0,398.0,
-Dominican Republic,346,421.0,399.0,
+Dominican Republic,340,417.0,392.0,477.0
+Dominican Republic,341,418.0,393.0,477.0
+Dominican Republic,342,418.0,396.0,479.0
+Dominican Republic,343,419.0,396.0,481.0
+Dominican Republic,344,419.0,396.0,483.0
+Dominican Republic,345,420.0,398.0,483.0
+Dominican Republic,346,421.0,399.0,485.0
 Dominican Republic,347,422.0,399.0,
 Dominican Republic,348,422.0,400.0,
 Dominican Republic,349,424.0,402.0,
@@ -13130,13 +13130,13 @@ Ecuador,336,911.0,918.0,896.0
 Ecuador,337,915.0,921.0,899.0
 Ecuador,338,919.0,926.0,900.0
 Ecuador,339,923.0,930.0,905.0
-Ecuador,340,927.0,935.0,
-Ecuador,341,929.0,936.0,
-Ecuador,342,934.0,939.0,
-Ecuador,343,937.0,941.0,
-Ecuador,344,942.0,941.0,
-Ecuador,345,947.0,945.0,
-Ecuador,346,951.0,947.0,
+Ecuador,340,927.0,935.0,910.0
+Ecuador,341,929.0,936.0,914.0
+Ecuador,342,934.0,939.0,918.0
+Ecuador,343,937.0,941.0,922.0
+Ecuador,344,942.0,941.0,927.0
+Ecuador,345,947.0,945.0,930.0
+Ecuador,346,951.0,947.0,931.0
 Ecuador,347,955.0,949.0,
 Ecuador,348,958.0,951.0,
 Ecuador,349,962.0,955.0,
@@ -13436,13 +13436,13 @@ Egypt,336,1398.0,1524.0,1859.0
 Egypt,337,1404.0,1534.0,1860.0
 Egypt,338,1408.0,1536.0,1861.0
 Egypt,339,1413.0,1545.0,1865.0
-Egypt,340,1415.0,1551.0,
-Egypt,341,1420.0,1553.0,
-Egypt,342,1424.0,1556.0,
-Egypt,343,1426.0,1561.0,
-Egypt,344,1430.0,1569.0,
-Egypt,345,1435.0,1573.0,
-Egypt,346,1439.0,1576.0,
+Egypt,340,1415.0,1551.0,1870.0
+Egypt,341,1420.0,1553.0,1873.0
+Egypt,342,1424.0,1556.0,1874.0
+Egypt,343,1426.0,1561.0,1878.0
+Egypt,344,1430.0,1569.0,1881.0
+Egypt,345,1435.0,1573.0,1893.0
+Egypt,346,1439.0,1576.0,1899.0
 Egypt,347,1443.0,1580.0,
 Egypt,348,1448.0,1587.0,
 Egypt,349,1452.0,1589.0,
@@ -13742,13 +13742,13 @@ El Salvador,336,204.0,191.0,182.0
 El Salvador,337,205.0,191.0,183.0
 El Salvador,338,206.0,192.0,183.0
 El Salvador,339,207.0,192.0,185.0
-El Salvador,340,207.0,192.0,
-El Salvador,341,208.0,192.0,
-El Salvador,342,208.0,193.0,
-El Salvador,343,208.0,193.0,
-El Salvador,344,209.0,193.0,
-El Salvador,345,209.0,193.0,
-El Salvador,346,210.0,193.0,
+El Salvador,340,207.0,192.0,185.0
+El Salvador,341,208.0,192.0,186.0
+El Salvador,342,208.0,193.0,187.0
+El Salvador,343,208.0,193.0,187.0
+El Salvador,344,209.0,193.0,188.0
+El Salvador,345,209.0,193.0,188.0
+El Salvador,346,210.0,193.0,190.0
 El Salvador,347,210.0,193.0,
 El Salvador,348,210.0,193.0,
 El Salvador,349,212.0,193.0,
@@ -14048,13 +14048,13 @@ Equatorial Guinea,336,172.0,133.0,155.0
 Equatorial Guinea,337,172.0,134.0,155.0
 Equatorial Guinea,338,174.0,135.0,155.0
 Equatorial Guinea,339,174.0,135.0,155.0
-Equatorial Guinea,340,175.0,136.0,
-Equatorial Guinea,341,175.0,137.0,
-Equatorial Guinea,342,176.0,137.0,
-Equatorial Guinea,343,176.0,138.0,
-Equatorial Guinea,344,177.0,140.0,
-Equatorial Guinea,345,178.0,140.0,
-Equatorial Guinea,346,178.0,142.0,
+Equatorial Guinea,340,175.0,136.0,157.0
+Equatorial Guinea,341,175.0,137.0,158.0
+Equatorial Guinea,342,176.0,137.0,158.0
+Equatorial Guinea,343,176.0,138.0,158.0
+Equatorial Guinea,344,177.0,140.0,159.0
+Equatorial Guinea,345,178.0,140.0,160.0
+Equatorial Guinea,346,178.0,142.0,160.0
 Equatorial Guinea,347,179.0,144.0,
 Equatorial Guinea,348,179.0,144.0,
 Equatorial Guinea,349,181.0,144.0,
@@ -14354,13 +14354,13 @@ Eritrea,336,11.0,13.0,8.0
 Eritrea,337,11.0,13.0,8.0
 Eritrea,338,11.0,13.0,9.0
 Eritrea,339,11.0,13.0,9.0
-Eritrea,340,11.0,13.0,
-Eritrea,341,11.0,13.0,
-Eritrea,342,11.0,13.0,
-Eritrea,343,11.0,13.0,
-Eritrea,344,11.0,13.0,
-Eritrea,345,11.0,13.0,
-Eritrea,346,11.0,13.0,
+Eritrea,340,11.0,13.0,9.0
+Eritrea,341,11.0,13.0,9.0
+Eritrea,342,11.0,13.0,9.0
+Eritrea,343,11.0,13.0,9.0
+Eritrea,344,11.0,13.0,9.0
+Eritrea,345,11.0,13.0,9.0
+Eritrea,346,11.0,13.0,9.0
 Eritrea,347,11.0,13.0,
 Eritrea,348,11.0,13.0,
 Eritrea,349,11.0,13.0,
@@ -14660,13 +14660,13 @@ Estonia,336,203.0,156.0,179.0
 Estonia,337,205.0,156.0,180.0
 Estonia,338,206.0,157.0,180.0
 Estonia,339,206.0,160.0,180.0
-Estonia,340,206.0,160.0,
-Estonia,341,206.0,162.0,
-Estonia,342,207.0,163.0,
-Estonia,343,207.0,163.0,
-Estonia,344,208.0,165.0,
-Estonia,345,208.0,165.0,
-Estonia,346,208.0,165.0,
+Estonia,340,206.0,160.0,181.0
+Estonia,341,206.0,162.0,181.0
+Estonia,342,207.0,163.0,181.0
+Estonia,343,207.0,163.0,181.0
+Estonia,344,208.0,165.0,181.0
+Estonia,345,208.0,165.0,181.0
+Estonia,346,208.0,165.0,182.0
 Estonia,347,209.0,165.0,
 Estonia,348,209.0,166.0,
 Estonia,349,210.0,166.0,
@@ -14966,13 +14966,13 @@ Faroe Islands,336,20.0,18.0,28.0
 Faroe Islands,337,20.0,18.0,28.0
 Faroe Islands,338,20.0,18.0,28.0
 Faroe Islands,339,20.0,18.0,28.0
-Faroe Islands,340,20.0,18.0,
-Faroe Islands,341,20.0,18.0,
-Faroe Islands,342,20.0,18.0,
-Faroe Islands,343,20.0,18.0,
-Faroe Islands,344,20.0,18.0,
-Faroe Islands,345,21.0,18.0,
-Faroe Islands,346,21.0,18.0,
+Faroe Islands,340,20.0,18.0,28.0
+Faroe Islands,341,20.0,18.0,28.0
+Faroe Islands,342,20.0,18.0,28.0
+Faroe Islands,343,20.0,18.0,28.0
+Faroe Islands,344,20.0,18.0,28.0
+Faroe Islands,345,21.0,18.0,28.0
+Faroe Islands,346,21.0,18.0,28.0
 Faroe Islands,347,21.0,18.0,
 Faroe Islands,348,21.0,18.0,
 Faroe Islands,349,21.0,18.0,
@@ -15272,13 +15272,13 @@ Fiji,336,207.0,186.0,164.0
 Fiji,337,207.0,187.0,164.0
 Fiji,338,207.0,188.0,164.0
 Fiji,339,207.0,189.0,165.0
-Fiji,340,208.0,191.0,
-Fiji,341,208.0,191.0,
-Fiji,342,208.0,191.0,
-Fiji,343,209.0,192.0,
-Fiji,344,210.0,193.0,
-Fiji,345,210.0,194.0,
-Fiji,346,212.0,195.0,
+Fiji,340,208.0,191.0,165.0
+Fiji,341,208.0,191.0,166.0
+Fiji,342,208.0,191.0,166.0
+Fiji,343,209.0,192.0,166.0
+Fiji,344,210.0,193.0,166.0
+Fiji,345,210.0,194.0,168.0
+Fiji,346,212.0,195.0,170.0
 Fiji,347,214.0,196.0,
 Fiji,348,214.0,196.0,
 Fiji,349,216.0,198.0,
@@ -15578,13 +15578,13 @@ Finland,336,1515.0,1659.0,1538.0
 Finland,337,1525.0,1668.0,1540.0
 Finland,338,1531.0,1671.0,1543.0
 Finland,339,1540.0,1680.0,1550.0
-Finland,340,1543.0,1686.0,
-Finland,341,1548.0,1692.0,
-Finland,342,1554.0,1699.0,
-Finland,343,1559.0,1708.0,
-Finland,344,1567.0,1712.0,
-Finland,345,1571.0,1721.0,
-Finland,346,1576.0,1726.0,
+Finland,340,1543.0,1686.0,1554.0
+Finland,341,1548.0,1692.0,1559.0
+Finland,342,1554.0,1699.0,1567.0
+Finland,343,1559.0,1708.0,1573.0
+Finland,344,1567.0,1712.0,1580.0
+Finland,345,1571.0,1721.0,1584.0
+Finland,346,1576.0,1726.0,1589.0
 Finland,347,1582.0,1737.0,
 Finland,348,1588.0,1741.0,
 Finland,349,1595.0,1748.0,
@@ -15884,13 +15884,13 @@ France,336,6184.0,6058.0,5941.0
 France,337,6206.0,6087.0,5951.0
 France,338,6227.0,6113.0,5963.0
 France,339,6244.0,6129.0,5978.0
-France,340,6265.0,6151.0,
-France,341,6289.0,6169.0,
-France,342,6301.0,6194.0,
-France,343,6313.0,6211.0,
-France,344,6346.0,6229.0,
-France,345,6366.0,6246.0,
-France,346,6384.0,6270.0,
+France,340,6265.0,6151.0,5991.0
+France,341,6289.0,6169.0,5998.0
+France,342,6301.0,6194.0,6013.0
+France,343,6313.0,6211.0,6041.0
+France,344,6346.0,6229.0,6065.0
+France,345,6366.0,6246.0,6085.0
+France,346,6384.0,6270.0,6106.0
 France,347,6398.0,6298.0,
 France,348,6428.0,6321.0,
 France,349,6448.0,6347.0,
@@ -16190,13 +16190,13 @@ French Guiana,336,66.0,51.0,43.0
 French Guiana,337,67.0,51.0,43.0
 French Guiana,338,67.0,51.0,43.0
 French Guiana,339,67.0,51.0,43.0
-French Guiana,340,67.0,51.0,
-French Guiana,341,68.0,51.0,
-French Guiana,342,68.0,52.0,
-French Guiana,343,68.0,52.0,
-French Guiana,344,68.0,52.0,
-French Guiana,345,68.0,52.0,
-French Guiana,346,68.0,52.0,
+French Guiana,340,67.0,51.0,43.0
+French Guiana,341,68.0,51.0,43.0
+French Guiana,342,68.0,52.0,43.0
+French Guiana,343,68.0,52.0,44.0
+French Guiana,344,68.0,52.0,44.0
+French Guiana,345,68.0,52.0,44.0
+French Guiana,346,68.0,52.0,44.0
 French Guiana,347,69.0,53.0,
 French Guiana,348,69.0,53.0,
 French Guiana,349,70.0,53.0,
@@ -16496,13 +16496,13 @@ French Polynesia,336,23.0,28.0,26.0
 French Polynesia,337,23.0,28.0,26.0
 French Polynesia,338,23.0,28.0,26.0
 French Polynesia,339,23.0,28.0,26.0
-French Polynesia,340,23.0,28.0,
-French Polynesia,341,23.0,28.0,
-French Polynesia,342,23.0,28.0,
-French Polynesia,343,23.0,28.0,
-French Polynesia,344,23.0,28.0,
-French Polynesia,345,24.0,28.0,
-French Polynesia,346,24.0,28.0,
+French Polynesia,340,23.0,28.0,26.0
+French Polynesia,341,23.0,28.0,26.0
+French Polynesia,342,23.0,28.0,26.0
+French Polynesia,343,23.0,28.0,26.0
+French Polynesia,344,23.0,28.0,26.0
+French Polynesia,345,24.0,28.0,26.0
+French Polynesia,346,24.0,28.0,26.0
 French Polynesia,347,24.0,29.0,
 French Polynesia,348,24.0,29.0,
 French Polynesia,349,24.0,29.0,
@@ -16802,13 +16802,13 @@ Gabon,336,366.0,382.0,309.0
 Gabon,337,367.0,383.0,309.0
 Gabon,338,369.0,385.0,310.0
 Gabon,339,371.0,388.0,310.0
-Gabon,340,372.0,389.0,
-Gabon,341,373.0,390.0,
-Gabon,342,373.0,391.0,
-Gabon,343,377.0,391.0,
-Gabon,344,377.0,394.0,
-Gabon,345,379.0,397.0,
-Gabon,346,380.0,401.0,
+Gabon,340,372.0,389.0,310.0
+Gabon,341,373.0,390.0,310.0
+Gabon,342,373.0,391.0,310.0
+Gabon,343,377.0,391.0,312.0
+Gabon,344,377.0,394.0,313.0
+Gabon,345,379.0,397.0,313.0
+Gabon,346,380.0,401.0,313.0
 Gabon,347,382.0,402.0,
 Gabon,348,382.0,403.0,
 Gabon,349,383.0,404.0,
@@ -17108,13 +17108,13 @@ Georgia,336,301.0,297.0,315.0
 Georgia,337,302.0,298.0,315.0
 Georgia,338,302.0,300.0,316.0
 Georgia,339,304.0,301.0,316.0
-Georgia,340,304.0,301.0,
-Georgia,341,306.0,303.0,
-Georgia,342,307.0,303.0,
-Georgia,343,307.0,304.0,
-Georgia,344,309.0,304.0,
-Georgia,345,309.0,305.0,
-Georgia,346,309.0,306.0,
+Georgia,340,304.0,301.0,317.0
+Georgia,341,306.0,303.0,318.0
+Georgia,342,307.0,303.0,318.0
+Georgia,343,307.0,304.0,318.0
+Georgia,344,309.0,304.0,318.0
+Georgia,345,309.0,305.0,318.0
+Georgia,346,309.0,306.0,320.0
 Georgia,347,309.0,307.0,
 Georgia,348,309.0,307.0,
 Georgia,349,309.0,307.0,
@@ -17414,13 +17414,13 @@ Germany,336,3974.0,3928.0,4362.0
 Germany,337,3990.0,3940.0,4380.0
 Germany,338,3998.0,3947.0,4394.0
 Germany,339,4010.0,3964.0,4402.0
-Germany,340,4025.0,3979.0,
-Germany,341,4039.0,3992.0,
-Germany,342,4057.0,4001.0,
-Germany,343,4074.0,4021.0,
-Germany,344,4087.0,4037.0,
-Germany,345,4094.0,4051.0,
-Germany,346,4102.0,4066.0,
+Germany,340,4025.0,3979.0,4421.0
+Germany,341,4039.0,3992.0,4439.0
+Germany,342,4057.0,4001.0,4457.0
+Germany,343,4074.0,4021.0,4478.0
+Germany,344,4087.0,4037.0,4500.0
+Germany,345,4094.0,4051.0,4517.0
+Germany,346,4102.0,4066.0,4531.0
 Germany,347,4111.0,4086.0,
 Germany,348,4127.0,4100.0,
 Germany,349,4137.0,4114.0,
@@ -17720,13 +17720,13 @@ Ghana,336,115.0,131.0,128.0
 Ghana,337,115.0,131.0,128.0
 Ghana,338,116.0,132.0,128.0
 Ghana,339,117.0,132.0,129.0
-Ghana,340,117.0,132.0,
-Ghana,341,118.0,132.0,
-Ghana,342,118.0,132.0,
-Ghana,343,118.0,132.0,
-Ghana,344,120.0,132.0,
-Ghana,345,120.0,133.0,
-Ghana,346,120.0,134.0,
+Ghana,340,117.0,132.0,129.0
+Ghana,341,118.0,132.0,130.0
+Ghana,342,118.0,132.0,130.0
+Ghana,343,118.0,132.0,132.0
+Ghana,344,120.0,132.0,132.0
+Ghana,345,120.0,133.0,132.0
+Ghana,346,120.0,134.0,133.0
 Ghana,347,120.0,135.0,
 Ghana,348,121.0,135.0,
 Ghana,349,121.0,136.0,
@@ -18026,13 +18026,13 @@ Gibraltar,336,580.0,600.0,569.0
 Gibraltar,337,582.0,603.0,570.0
 Gibraltar,338,585.0,604.0,570.0
 Gibraltar,339,587.0,605.0,572.0
-Gibraltar,340,590.0,609.0,
-Gibraltar,341,590.0,613.0,
-Gibraltar,342,590.0,613.0,
-Gibraltar,343,590.0,615.0,
-Gibraltar,344,593.0,621.0,
-Gibraltar,345,595.0,625.0,
-Gibraltar,346,597.0,628.0,
+Gibraltar,340,590.0,609.0,574.0
+Gibraltar,341,590.0,613.0,576.0
+Gibraltar,342,590.0,613.0,577.0
+Gibraltar,343,590.0,615.0,579.0
+Gibraltar,344,593.0,621.0,580.0
+Gibraltar,345,595.0,625.0,582.0
+Gibraltar,346,597.0,628.0,585.0
 Gibraltar,347,598.0,635.0,
 Gibraltar,348,603.0,635.0,
 Gibraltar,349,604.0,635.0,
@@ -18332,13 +18332,13 @@ Great Britain,336,0.0,0.0,21.0
 Great Britain,337,0.0,0.0,21.0
 Great Britain,338,0.0,0.0,21.0
 Great Britain,339,0.0,0.0,21.0
-Great Britain,340,0.0,0.0,
-Great Britain,341,0.0,0.0,
-Great Britain,342,0.0,0.0,
-Great Britain,343,0.0,0.0,
-Great Britain,344,0.0,0.0,
-Great Britain,345,0.0,0.0,
-Great Britain,346,0.0,0.0,
+Great Britain,340,0.0,0.0,21.0
+Great Britain,341,0.0,0.0,21.0
+Great Britain,342,0.0,0.0,21.0
+Great Britain,343,0.0,0.0,21.0
+Great Britain,344,0.0,0.0,21.0
+Great Britain,345,0.0,0.0,21.0
+Great Britain,346,0.0,0.0,21.0
 Great Britain,347,0.0,0.0,
 Great Britain,348,0.0,0.0,
 Great Britain,349,0.0,0.0,
@@ -18638,13 +18638,13 @@ Greece,336,5221.0,5254.0,5132.0
 Greece,337,5242.0,5274.0,5141.0
 Greece,338,5266.0,5299.0,5155.0
 Greece,339,5281.0,5317.0,5166.0
-Greece,340,5297.0,5337.0,
-Greece,341,5321.0,5354.0,
-Greece,342,5338.0,5373.0,
-Greece,343,5350.0,5400.0,
-Greece,344,5371.0,5421.0,
-Greece,345,5385.0,5441.0,
-Greece,346,5407.0,5449.0,
+Greece,340,5297.0,5337.0,5178.0
+Greece,341,5321.0,5354.0,5187.0
+Greece,342,5338.0,5373.0,5202.0
+Greece,343,5350.0,5400.0,5226.0
+Greece,344,5371.0,5421.0,5236.0
+Greece,345,5385.0,5441.0,5256.0
+Greece,346,5407.0,5449.0,5273.0
 Greece,347,5425.0,5460.0,
 Greece,348,5442.0,5475.0,
 Greece,349,5451.0,5491.0,
@@ -18944,13 +18944,13 @@ Grenada,336,87.0,94.0,104.0
 Grenada,337,87.0,95.0,104.0
 Grenada,338,87.0,95.0,104.0
 Grenada,339,87.0,95.0,105.0
-Grenada,340,87.0,95.0,
-Grenada,341,88.0,95.0,
-Grenada,342,89.0,96.0,
-Grenada,343,89.0,97.0,
-Grenada,344,89.0,98.0,
-Grenada,345,89.0,98.0,
-Grenada,346,91.0,98.0,
+Grenada,340,87.0,95.0,105.0
+Grenada,341,88.0,95.0,105.0
+Grenada,342,89.0,96.0,105.0
+Grenada,343,89.0,97.0,105.0
+Grenada,344,89.0,98.0,105.0
+Grenada,345,89.0,98.0,106.0
+Grenada,346,91.0,98.0,106.0
 Grenada,347,91.0,98.0,
 Grenada,348,91.0,98.0,
 Grenada,349,91.0,98.0,
@@ -19250,13 +19250,13 @@ Guadeloupe,336,147.0,142.0,151.0
 Guadeloupe,337,147.0,142.0,152.0
 Guadeloupe,338,147.0,143.0,152.0
 Guadeloupe,339,148.0,143.0,152.0
-Guadeloupe,340,149.0,144.0,
-Guadeloupe,341,150.0,145.0,
-Guadeloupe,342,151.0,146.0,
-Guadeloupe,343,152.0,146.0,
-Guadeloupe,344,153.0,147.0,
-Guadeloupe,345,153.0,147.0,
-Guadeloupe,346,153.0,147.0,
+Guadeloupe,340,149.0,144.0,153.0
+Guadeloupe,341,150.0,145.0,153.0
+Guadeloupe,342,151.0,146.0,155.0
+Guadeloupe,343,152.0,146.0,156.0
+Guadeloupe,344,153.0,147.0,156.0
+Guadeloupe,345,153.0,147.0,156.0
+Guadeloupe,346,153.0,147.0,156.0
 Guadeloupe,347,154.0,147.0,
 Guadeloupe,348,154.0,147.0,
 Guadeloupe,349,154.0,147.0,
@@ -19556,13 +19556,13 @@ Guam,336,56.0,52.0,45.0
 Guam,337,57.0,53.0,45.0
 Guam,338,58.0,53.0,45.0
 Guam,339,59.0,53.0,45.0
-Guam,340,59.0,53.0,
-Guam,341,59.0,53.0,
-Guam,342,59.0,53.0,
-Guam,343,59.0,53.0,
-Guam,344,59.0,53.0,
-Guam,345,59.0,53.0,
-Guam,346,59.0,53.0,
+Guam,340,59.0,53.0,45.0
+Guam,341,59.0,53.0,45.0
+Guam,342,59.0,53.0,45.0
+Guam,343,59.0,53.0,46.0
+Guam,344,59.0,53.0,46.0
+Guam,345,59.0,53.0,46.0
+Guam,346,59.0,53.0,47.0
 Guam,347,59.0,53.0,
 Guam,348,60.0,53.0,
 Guam,349,60.0,54.0,
@@ -19862,13 +19862,13 @@ Guatemala,336,359.0,356.0,402.0
 Guatemala,337,360.0,356.0,404.0
 Guatemala,338,361.0,358.0,406.0
 Guatemala,339,362.0,359.0,408.0
-Guatemala,340,363.0,362.0,
-Guatemala,341,364.0,363.0,
-Guatemala,342,365.0,363.0,
-Guatemala,343,366.0,364.0,
-Guatemala,344,366.0,364.0,
-Guatemala,345,367.0,366.0,
-Guatemala,346,367.0,368.0,
+Guatemala,340,363.0,362.0,409.0
+Guatemala,341,364.0,363.0,410.0
+Guatemala,342,365.0,363.0,412.0
+Guatemala,343,366.0,364.0,414.0
+Guatemala,344,366.0,364.0,415.0
+Guatemala,345,367.0,366.0,415.0
+Guatemala,346,367.0,368.0,417.0
 Guatemala,347,368.0,368.0,
 Guatemala,348,369.0,370.0,
 Guatemala,349,371.0,370.0,
@@ -20168,13 +20168,13 @@ Guinea,336,143.0,149.0,166.0
 Guinea,337,144.0,151.0,167.0
 Guinea,338,144.0,151.0,168.0
 Guinea,339,145.0,152.0,168.0
-Guinea,340,145.0,153.0,
-Guinea,341,146.0,153.0,
-Guinea,342,146.0,153.0,
-Guinea,343,146.0,155.0,
-Guinea,344,148.0,155.0,
-Guinea,345,148.0,157.0,
-Guinea,346,148.0,158.0,
+Guinea,340,145.0,153.0,169.0
+Guinea,341,146.0,153.0,170.0
+Guinea,342,146.0,153.0,170.0
+Guinea,343,146.0,155.0,171.0
+Guinea,344,148.0,155.0,171.0
+Guinea,345,148.0,157.0,172.0
+Guinea,346,148.0,158.0,172.0
 Guinea,347,150.0,158.0,
 Guinea,348,150.0,159.0,
 Guinea,349,150.0,159.0,
@@ -20474,13 +20474,13 @@ Guinea-Bissau,336,23.0,4.0,3.0
 Guinea-Bissau,337,23.0,4.0,3.0
 Guinea-Bissau,338,23.0,4.0,3.0
 Guinea-Bissau,339,23.0,4.0,3.0
-Guinea-Bissau,340,23.0,4.0,
-Guinea-Bissau,341,23.0,4.0,
-Guinea-Bissau,342,23.0,4.0,
-Guinea-Bissau,343,24.0,4.0,
-Guinea-Bissau,344,24.0,4.0,
-Guinea-Bissau,345,24.0,4.0,
-Guinea-Bissau,346,24.0,4.0,
+Guinea-Bissau,340,23.0,4.0,3.0
+Guinea-Bissau,341,23.0,4.0,3.0
+Guinea-Bissau,342,23.0,4.0,3.0
+Guinea-Bissau,343,24.0,4.0,3.0
+Guinea-Bissau,344,24.0,4.0,3.0
+Guinea-Bissau,345,24.0,4.0,3.0
+Guinea-Bissau,346,24.0,4.0,4.0
 Guinea-Bissau,347,24.0,4.0,
 Guinea-Bissau,348,24.0,4.0,
 Guinea-Bissau,349,24.0,5.0,
@@ -20780,13 +20780,13 @@ Guyana,336,434.0,491.0,614.0
 Guyana,337,437.0,495.0,617.0
 Guyana,338,437.0,497.0,620.0
 Guyana,339,439.0,500.0,625.0
-Guyana,340,439.0,502.0,
-Guyana,341,439.0,504.0,
-Guyana,342,440.0,506.0,
-Guyana,343,441.0,509.0,
-Guyana,344,445.0,510.0,
-Guyana,345,447.0,512.0,
-Guyana,346,449.0,516.0,
+Guyana,340,439.0,502.0,626.0
+Guyana,341,439.0,504.0,627.0
+Guyana,342,440.0,506.0,630.0
+Guyana,343,441.0,509.0,631.0
+Guyana,344,445.0,510.0,635.0
+Guyana,345,447.0,512.0,640.0
+Guyana,346,449.0,516.0,642.0
 Guyana,347,451.0,519.0,
 Guyana,348,455.0,519.0,
 Guyana,349,456.0,522.0,
@@ -21086,13 +21086,13 @@ Haiti,336,60.0,65.0,71.0
 Haiti,337,60.0,65.0,71.0
 Haiti,338,61.0,65.0,72.0
 Haiti,339,61.0,65.0,73.0
-Haiti,340,61.0,65.0,
-Haiti,341,61.0,65.0,
-Haiti,342,61.0,65.0,
-Haiti,343,62.0,65.0,
-Haiti,344,62.0,65.0,
-Haiti,345,62.0,65.0,
-Haiti,346,62.0,65.0,
+Haiti,340,61.0,65.0,73.0
+Haiti,341,61.0,65.0,73.0
+Haiti,342,61.0,65.0,74.0
+Haiti,343,62.0,65.0,74.0
+Haiti,344,62.0,65.0,74.0
+Haiti,345,62.0,65.0,74.0
+Haiti,346,62.0,65.0,74.0
 Haiti,347,62.0,65.0,
 Haiti,348,62.0,66.0,
 Haiti,349,62.0,66.0,
@@ -21392,13 +21392,13 @@ Honduras,336,227.0,247.0,295.0
 Honduras,337,228.0,247.0,296.0
 Honduras,338,230.0,247.0,297.0
 Honduras,339,231.0,247.0,297.0
-Honduras,340,232.0,248.0,
-Honduras,341,232.0,248.0,
-Honduras,342,232.0,249.0,
-Honduras,343,233.0,250.0,
-Honduras,344,235.0,250.0,
-Honduras,345,236.0,253.0,
-Honduras,346,236.0,253.0,
+Honduras,340,232.0,248.0,297.0
+Honduras,341,232.0,248.0,297.0
+Honduras,342,232.0,249.0,298.0
+Honduras,343,233.0,250.0,298.0
+Honduras,344,235.0,250.0,299.0
+Honduras,345,236.0,253.0,300.0
+Honduras,346,236.0,253.0,303.0
 Honduras,347,236.0,253.0,
 Honduras,348,237.0,254.0,
 Honduras,349,238.0,256.0,
@@ -21696,15 +21696,15 @@ Hong Kong SAR,334,1352.0,1482.0,1600.0
 Hong Kong SAR,335,1357.0,1486.0,1607.0
 Hong Kong SAR,336,1361.0,1491.0,1610.0
 Hong Kong SAR,337,1369.0,1498.0,1618.0
-Hong Kong SAR,338,1373.0,1504.0,1625.0
-Hong Kong SAR,339,1379.0,1515.0,1628.0
-Hong Kong SAR,340,1385.0,1523.0,
-Hong Kong SAR,341,1390.0,1529.0,
-Hong Kong SAR,342,1394.0,1537.0,
-Hong Kong SAR,343,1398.0,1544.0,
-Hong Kong SAR,344,1405.0,1554.0,
-Hong Kong SAR,345,1410.0,1561.0,
-Hong Kong SAR,346,1416.0,1567.0,
+Hong Kong SAR,338,1373.0,1504.0,1626.0
+Hong Kong SAR,339,1379.0,1515.0,1629.0
+Hong Kong SAR,340,1385.0,1523.0,1630.0
+Hong Kong SAR,341,1390.0,1529.0,1639.0
+Hong Kong SAR,342,1394.0,1537.0,1649.0
+Hong Kong SAR,343,1398.0,1544.0,1652.0
+Hong Kong SAR,344,1405.0,1554.0,1659.0
+Hong Kong SAR,345,1410.0,1561.0,1661.0
+Hong Kong SAR,346,1416.0,1567.0,1668.0
 Hong Kong SAR,347,1421.0,1577.0,
 Hong Kong SAR,348,1428.0,1585.0,
 Hong Kong SAR,349,1430.0,1595.0,
@@ -22004,13 +22004,13 @@ Iceland,336,114.0,135.0,132.0
 Iceland,337,115.0,135.0,133.0
 Iceland,338,115.0,136.0,135.0
 Iceland,339,116.0,136.0,135.0
-Iceland,340,116.0,136.0,
-Iceland,341,117.0,136.0,
-Iceland,342,118.0,136.0,
-Iceland,343,119.0,136.0,
-Iceland,344,119.0,137.0,
-Iceland,345,119.0,137.0,
-Iceland,346,119.0,137.0,
+Iceland,340,116.0,136.0,135.0
+Iceland,341,117.0,136.0,136.0
+Iceland,342,118.0,136.0,136.0
+Iceland,343,119.0,136.0,137.0
+Iceland,344,119.0,137.0,138.0
+Iceland,345,119.0,137.0,139.0
+Iceland,346,119.0,137.0,140.0
 Iceland,347,119.0,137.0,
 Iceland,348,120.0,137.0,
 Iceland,349,122.0,139.0,
@@ -22310,13 +22310,13 @@ India,336,5982.0,5095.0,6698.0
 India,337,6003.0,5117.0,6714.0
 India,338,6023.0,5130.0,6738.0
 India,339,6045.0,5151.0,6763.0
-India,340,6061.0,5169.0,
-India,341,6079.0,5202.0,
-India,342,6097.0,5220.0,
-India,343,6106.0,5233.0,
-India,344,6125.0,5243.0,
-India,345,6142.0,5255.0,
-India,346,6167.0,5269.0,
+India,340,6061.0,5169.0,6793.0
+India,341,6079.0,5202.0,6818.0
+India,342,6097.0,5220.0,6843.0
+India,343,6106.0,5233.0,6871.0
+India,344,6125.0,5243.0,6891.0
+India,345,6142.0,5255.0,6920.0
+India,346,6167.0,5269.0,6948.0
 India,347,6188.0,5282.0,
 India,348,6208.0,5290.0,
 India,349,6229.0,5298.0,
@@ -22616,13 +22616,13 @@ Indonesia,336,21758.0,21308.0,22530.0
 Indonesia,337,21839.0,21422.0,22613.0
 Indonesia,338,21893.0,21509.0,22682.0
 Indonesia,339,21965.0,21599.0,22759.0
-Indonesia,340,22035.0,21705.0,
-Indonesia,341,22126.0,21794.0,
-Indonesia,342,22213.0,21873.0,
-Indonesia,343,22290.0,21951.0,
-Indonesia,344,22372.0,22018.0,
-Indonesia,345,22441.0,22094.0,
-Indonesia,346,22530.0,22153.0,
+Indonesia,340,22035.0,21705.0,22848.0
+Indonesia,341,22126.0,21794.0,22916.0
+Indonesia,342,22213.0,21873.0,23003.0
+Indonesia,343,22290.0,21951.0,23085.0
+Indonesia,344,22372.0,22018.0,23158.0
+Indonesia,345,22441.0,22094.0,23245.0
+Indonesia,346,22530.0,22153.0,23335.0
 Indonesia,347,22608.0,22231.0,
 Indonesia,348,22693.0,22298.0,
 Indonesia,349,22786.0,22370.0,
@@ -22922,13 +22922,13 @@ Iran,336,675.0,1178.0,525.0
 Iran,337,676.0,1178.0,527.0
 Iran,338,677.0,1179.0,528.0
 Iran,339,677.0,1180.0,529.0
-Iran,340,678.0,1181.0,
-Iran,341,678.0,1182.0,
-Iran,342,681.0,1183.0,
-Iran,343,682.0,1183.0,
-Iran,344,682.0,1183.0,
-Iran,345,684.0,1183.0,
-Iran,346,685.0,1183.0,
+Iran,340,678.0,1181.0,529.0
+Iran,341,678.0,1182.0,534.0
+Iran,342,681.0,1183.0,535.0
+Iran,343,682.0,1183.0,538.0
+Iran,344,682.0,1183.0,541.0
+Iran,345,684.0,1183.0,541.0
+Iran,346,685.0,1183.0,541.0
 Iran,347,686.0,1184.0,
 Iran,348,687.0,1184.0,
 Iran,349,690.0,1184.0,
@@ -23228,13 +23228,13 @@ Iraq,336,1603.0,1395.0,385.0
 Iraq,337,1609.0,1407.0,385.0
 Iraq,338,1613.0,1414.0,386.0
 Iraq,339,1620.0,1419.0,387.0
-Iraq,340,1628.0,1424.0,
-Iraq,341,1630.0,1429.0,
-Iraq,342,1634.0,1434.0,
-Iraq,343,1639.0,1437.0,
-Iraq,344,1645.0,1440.0,
-Iraq,345,1647.0,1445.0,
-Iraq,346,1652.0,1450.0,
+Iraq,340,1628.0,1424.0,388.0
+Iraq,341,1630.0,1429.0,390.0
+Iraq,342,1634.0,1434.0,390.0
+Iraq,343,1639.0,1437.0,390.0
+Iraq,344,1645.0,1440.0,391.0
+Iraq,345,1647.0,1445.0,391.0
+Iraq,346,1652.0,1450.0,392.0
 Iraq,347,1661.0,1455.0,
 Iraq,348,1670.0,1460.0,
 Iraq,349,1674.0,1464.0,
@@ -23534,13 +23534,13 @@ Ireland,336,682.0,745.0,639.0
 Ireland,337,684.0,748.0,641.0
 Ireland,338,686.0,749.0,643.0
 Ireland,339,690.0,752.0,646.0
-Ireland,340,691.0,753.0,
-Ireland,341,692.0,754.0,
-Ireland,342,693.0,756.0,
-Ireland,343,694.0,757.0,
-Ireland,344,700.0,758.0,
-Ireland,345,703.0,759.0,
-Ireland,346,706.0,761.0,
+Ireland,340,691.0,753.0,648.0
+Ireland,341,692.0,754.0,653.0
+Ireland,342,693.0,756.0,656.0
+Ireland,343,694.0,757.0,659.0
+Ireland,344,700.0,758.0,660.0
+Ireland,345,703.0,759.0,661.0
+Ireland,346,706.0,761.0,663.0
 Ireland,347,707.0,764.0,
 Ireland,348,709.0,766.0,
 Ireland,349,713.0,768.0,
@@ -23840,13 +23840,13 @@ Israel,336,224.0,211.0,253.0
 Israel,337,226.0,211.0,254.0
 Israel,338,227.0,213.0,254.0
 Israel,339,228.0,214.0,256.0
-Israel,340,230.0,214.0,
-Israel,341,231.0,215.0,
-Israel,342,231.0,217.0,
-Israel,343,232.0,218.0,
-Israel,344,232.0,218.0,
-Israel,345,232.0,220.0,
-Israel,346,234.0,221.0,
+Israel,340,230.0,214.0,256.0
+Israel,341,231.0,215.0,256.0
+Israel,342,231.0,217.0,256.0
+Israel,343,232.0,218.0,260.0
+Israel,344,232.0,218.0,260.0
+Israel,345,232.0,220.0,260.0
+Israel,346,234.0,221.0,263.0
 Israel,347,234.0,222.0,
 Israel,348,234.0,223.0,
 Israel,349,234.0,223.0,
@@ -24146,13 +24146,13 @@ Italy,336,6372.0,6296.0,6272.0
 Italy,337,6404.0,6318.0,6293.0
 Italy,338,6423.0,6345.0,6309.0
 Italy,339,6446.0,6364.0,6332.0
-Italy,340,6461.0,6393.0,
-Italy,341,6487.0,6415.0,
-Italy,342,6506.0,6431.0,
-Italy,343,6519.0,6447.0,
-Italy,344,6548.0,6467.0,
-Italy,345,6576.0,6491.0,
-Italy,346,6593.0,6510.0,
+Italy,340,6461.0,6393.0,6349.0
+Italy,341,6487.0,6415.0,6369.0
+Italy,342,6506.0,6431.0,6396.0
+Italy,343,6519.0,6447.0,6412.0
+Italy,344,6548.0,6467.0,6434.0
+Italy,345,6576.0,6491.0,6456.0
+Italy,346,6593.0,6510.0,6472.0
 Italy,347,6620.0,6528.0,
 Italy,348,6640.0,6551.0,
 Italy,349,6657.0,6571.0,
@@ -24452,13 +24452,13 @@ Jamaica,336,411.0,522.0,543.0
 Jamaica,337,412.0,527.0,545.0
 Jamaica,338,414.0,533.0,545.0
 Jamaica,339,417.0,536.0,546.0
-Jamaica,340,418.0,538.0,
-Jamaica,341,418.0,541.0,
-Jamaica,342,418.0,542.0,
-Jamaica,343,418.0,542.0,
-Jamaica,344,419.0,543.0,
-Jamaica,345,419.0,546.0,
-Jamaica,346,421.0,547.0,
+Jamaica,340,418.0,538.0,551.0
+Jamaica,341,418.0,541.0,555.0
+Jamaica,342,418.0,542.0,558.0
+Jamaica,343,418.0,542.0,558.0
+Jamaica,344,419.0,543.0,561.0
+Jamaica,345,419.0,546.0,562.0
+Jamaica,346,421.0,547.0,563.0
 Jamaica,347,421.0,549.0,
 Jamaica,348,421.0,552.0,
 Jamaica,349,423.0,553.0,
@@ -24756,15 +24756,15 @@ Japan,334,74994.0,70635.0,68485.0
 Japan,335,75220.0,70901.0,68911.0
 Japan,336,75485.0,71074.0,69146.0
 Japan,337,75780.0,71515.0,69469.0
-Japan,338,76041.0,71773.0,69747.0
-Japan,339,76348.0,72041.0,70021.0
-Japan,340,76631.0,72305.0,
-Japan,341,76881.0,72578.0,
-Japan,342,77105.0,72853.0,
-Japan,343,77355.0,73139.0,
-Japan,344,77639.0,73439.0,
-Japan,345,77861.0,73749.0,
-Japan,346,78164.0,74031.0,
+Japan,338,76041.0,71773.0,69748.0
+Japan,339,76348.0,72041.0,70025.0
+Japan,340,76631.0,72305.0,70305.0
+Japan,341,76881.0,72578.0,70538.0
+Japan,342,77105.0,72853.0,70858.0
+Japan,343,77355.0,73139.0,71112.0
+Japan,344,77639.0,73439.0,71390.0
+Japan,345,77861.0,73749.0,71661.0
+Japan,346,78164.0,74031.0,71928.0
 Japan,347,78457.0,74304.0,
 Japan,348,78738.0,74588.0,
 Japan,349,78971.0,74801.0,
@@ -25064,13 +25064,13 @@ Jordan,336,69.0,115.0,167.0
 Jordan,337,70.0,115.0,169.0
 Jordan,338,70.0,115.0,169.0
 Jordan,339,71.0,115.0,169.0
-Jordan,340,71.0,115.0,
-Jordan,341,71.0,115.0,
-Jordan,342,71.0,115.0,
-Jordan,343,72.0,115.0,
-Jordan,344,73.0,115.0,
-Jordan,345,74.0,115.0,
-Jordan,346,75.0,116.0,
+Jordan,340,71.0,115.0,169.0
+Jordan,341,71.0,115.0,169.0
+Jordan,342,71.0,115.0,169.0
+Jordan,343,72.0,115.0,170.0
+Jordan,344,73.0,115.0,170.0
+Jordan,345,74.0,115.0,170.0
+Jordan,346,75.0,116.0,170.0
 Jordan,347,75.0,116.0,
 Jordan,348,77.0,116.0,
 Jordan,349,77.0,116.0,
@@ -25370,13 +25370,13 @@ Kazakhstan,336,390.0,314.0,416.0
 Kazakhstan,337,392.0,316.0,418.0
 Kazakhstan,338,392.0,316.0,420.0
 Kazakhstan,339,393.0,317.0,420.0
-Kazakhstan,340,397.0,318.0,
-Kazakhstan,341,400.0,320.0,
-Kazakhstan,342,401.0,321.0,
-Kazakhstan,343,401.0,321.0,
-Kazakhstan,344,401.0,322.0,
-Kazakhstan,345,401.0,325.0,
-Kazakhstan,346,401.0,326.0,
+Kazakhstan,340,397.0,318.0,423.0
+Kazakhstan,341,400.0,320.0,426.0
+Kazakhstan,342,401.0,321.0,427.0
+Kazakhstan,343,401.0,321.0,429.0
+Kazakhstan,344,401.0,322.0,431.0
+Kazakhstan,345,401.0,325.0,431.0
+Kazakhstan,346,401.0,326.0,434.0
 Kazakhstan,347,405.0,329.0,
 Kazakhstan,348,406.0,330.0,
 Kazakhstan,349,406.0,330.0,
@@ -25676,13 +25676,13 @@ Kenya,336,195.0,231.0,242.0
 Kenya,337,195.0,233.0,243.0
 Kenya,338,198.0,235.0,243.0
 Kenya,339,201.0,238.0,243.0
-Kenya,340,201.0,238.0,
-Kenya,341,202.0,239.0,
-Kenya,342,203.0,240.0,
-Kenya,343,203.0,240.0,
-Kenya,344,204.0,242.0,
-Kenya,345,204.0,242.0,
-Kenya,346,206.0,243.0,
+Kenya,340,201.0,238.0,245.0
+Kenya,341,202.0,239.0,247.0
+Kenya,342,203.0,240.0,248.0
+Kenya,343,203.0,240.0,248.0
+Kenya,344,204.0,242.0,248.0
+Kenya,345,204.0,242.0,249.0
+Kenya,346,206.0,243.0,250.0
 Kenya,347,208.0,244.0,
 Kenya,348,208.0,246.0,
 Kenya,349,209.0,248.0,
@@ -25982,13 +25982,13 @@ Kiribati,336,22.0,23.0,21.0
 Kiribati,337,22.0,23.0,21.0
 Kiribati,338,22.0,23.0,21.0
 Kiribati,339,22.0,23.0,21.0
-Kiribati,340,22.0,23.0,
-Kiribati,341,22.0,23.0,
-Kiribati,342,22.0,23.0,
-Kiribati,343,22.0,23.0,
-Kiribati,344,22.0,23.0,
-Kiribati,345,22.0,23.0,
-Kiribati,346,22.0,23.0,
+Kiribati,340,22.0,23.0,21.0
+Kiribati,341,22.0,23.0,22.0
+Kiribati,342,22.0,23.0,22.0
+Kiribati,343,22.0,23.0,22.0
+Kiribati,344,22.0,23.0,22.0
+Kiribati,345,22.0,23.0,22.0
+Kiribati,346,22.0,23.0,22.0
 Kiribati,347,22.0,23.0,
 Kiribati,348,22.0,23.0,
 Kiribati,349,22.0,23.0,
@@ -26288,13 +26288,13 @@ Korea,336,20813.0,15996.0,18470.0
 Korea,337,20875.0,16084.0,18553.0
 Korea,338,20943.0,16136.0,18643.0
 Korea,339,21010.0,16195.0,18718.0
-Korea,340,21092.0,16255.0,
-Korea,341,21164.0,16338.0,
-Korea,342,21217.0,16420.0,
-Korea,343,21281.0,16475.0,
-Korea,344,21348.0,16530.0,
-Korea,345,21414.0,16598.0,
-Korea,346,21485.0,16646.0,
+Korea,340,21092.0,16255.0,18772.0
+Korea,341,21164.0,16338.0,18842.0
+Korea,342,21217.0,16420.0,18921.0
+Korea,343,21281.0,16475.0,18991.0
+Korea,344,21348.0,16530.0,19033.0
+Korea,345,21414.0,16598.0,19118.0
+Korea,346,21485.0,16646.0,19237.0
 Korea,347,21565.0,16691.0,
 Korea,348,21625.0,16740.0,
 Korea,349,21667.0,16791.0,
@@ -26594,13 +26594,13 @@ Kuwait,336,540.0,635.0,43.0
 Kuwait,337,543.0,638.0,43.0
 Kuwait,338,545.0,638.0,43.0
 Kuwait,339,546.0,639.0,43.0
-Kuwait,340,547.0,640.0,
-Kuwait,341,553.0,644.0,
-Kuwait,342,555.0,645.0,
-Kuwait,343,557.0,649.0,
-Kuwait,344,560.0,650.0,
-Kuwait,345,560.0,653.0,
-Kuwait,346,562.0,656.0,
+Kuwait,340,547.0,640.0,43.0
+Kuwait,341,553.0,644.0,43.0
+Kuwait,342,555.0,645.0,43.0
+Kuwait,343,557.0,649.0,43.0
+Kuwait,344,560.0,650.0,44.0
+Kuwait,345,560.0,653.0,44.0
+Kuwait,346,562.0,656.0,44.0
 Kuwait,347,565.0,657.0,
 Kuwait,348,566.0,660.0,
 Kuwait,349,566.0,661.0,
@@ -26900,13 +26900,13 @@ Latvia,336,343.0,326.0,232.0
 Latvia,337,346.0,329.0,232.0
 Latvia,338,348.0,330.0,232.0
 Latvia,339,350.0,330.0,233.0
-Latvia,340,350.0,331.0,
-Latvia,341,353.0,333.0,
-Latvia,342,354.0,333.0,
-Latvia,343,356.0,334.0,
-Latvia,344,357.0,335.0,
-Latvia,345,357.0,335.0,
-Latvia,346,358.0,336.0,
+Latvia,340,350.0,331.0,235.0
+Latvia,341,353.0,333.0,235.0
+Latvia,342,354.0,333.0,235.0
+Latvia,343,356.0,334.0,235.0
+Latvia,344,357.0,335.0,236.0
+Latvia,345,357.0,335.0,237.0
+Latvia,346,358.0,336.0,238.0
 Latvia,347,358.0,338.0,
 Latvia,348,360.0,339.0,
 Latvia,349,360.0,339.0,
@@ -27206,13 +27206,13 @@ Lebanon,336,222.0,268.0,219.0
 Lebanon,337,222.0,269.0,219.0
 Lebanon,338,222.0,269.0,221.0
 Lebanon,339,222.0,269.0,221.0
-Lebanon,340,222.0,272.0,
-Lebanon,341,222.0,273.0,
-Lebanon,342,222.0,273.0,
-Lebanon,343,222.0,274.0,
-Lebanon,344,224.0,274.0,
-Lebanon,345,226.0,274.0,
-Lebanon,346,227.0,275.0,
+Lebanon,340,222.0,272.0,224.0
+Lebanon,341,222.0,273.0,224.0
+Lebanon,342,222.0,273.0,228.0
+Lebanon,343,222.0,274.0,229.0
+Lebanon,344,224.0,274.0,232.0
+Lebanon,345,226.0,274.0,233.0
+Lebanon,346,227.0,275.0,234.0
 Lebanon,347,227.0,277.0,
 Lebanon,348,227.0,277.0,
 Lebanon,349,227.0,277.0,
@@ -27512,13 +27512,13 @@ Liberia,336,56.0,60.0,58.0
 Liberia,337,56.0,60.0,58.0
 Liberia,338,56.0,60.0,58.0
 Liberia,339,56.0,60.0,59.0
-Liberia,340,56.0,60.0,
-Liberia,341,57.0,60.0,
-Liberia,342,57.0,60.0,
-Liberia,343,58.0,61.0,
-Liberia,344,58.0,61.0,
-Liberia,345,58.0,62.0,
-Liberia,346,58.0,62.0,
+Liberia,340,56.0,60.0,59.0
+Liberia,341,57.0,60.0,60.0
+Liberia,342,57.0,60.0,60.0
+Liberia,343,58.0,61.0,60.0
+Liberia,344,58.0,61.0,60.0
+Liberia,345,58.0,62.0,60.0
+Liberia,346,58.0,62.0,60.0
 Liberia,347,58.0,62.0,
 Liberia,348,58.0,62.0,
 Liberia,349,58.0,63.0,
@@ -27818,13 +27818,13 @@ Libya,336,596.0,608.0,745.0
 Libya,337,596.0,609.0,749.0
 Libya,338,600.0,611.0,750.0
 Libya,339,602.0,613.0,753.0
-Libya,340,602.0,613.0,
-Libya,341,602.0,613.0,
-Libya,342,603.0,615.0,
-Libya,343,604.0,615.0,
-Libya,344,607.0,615.0,
-Libya,345,612.0,616.0,
-Libya,346,613.0,618.0,
+Libya,340,602.0,613.0,756.0
+Libya,341,602.0,613.0,757.0
+Libya,342,603.0,615.0,760.0
+Libya,343,604.0,615.0,763.0
+Libya,344,607.0,615.0,768.0
+Libya,345,612.0,616.0,774.0
+Libya,346,613.0,618.0,778.0
 Libya,347,615.0,618.0,
 Libya,348,620.0,618.0,
 Libya,349,622.0,618.0,
@@ -28124,13 +28124,13 @@ Lithuania,336,475.0,448.0,520.0
 Lithuania,337,476.0,450.0,520.0
 Lithuania,338,477.0,452.0,520.0
 Lithuania,339,480.0,453.0,520.0
-Lithuania,340,480.0,454.0,
-Lithuania,341,480.0,454.0,
-Lithuania,342,482.0,455.0,
-Lithuania,343,484.0,457.0,
-Lithuania,344,485.0,457.0,
-Lithuania,345,488.0,459.0,
-Lithuania,346,489.0,460.0,
+Lithuania,340,480.0,454.0,522.0
+Lithuania,341,480.0,454.0,522.0
+Lithuania,342,482.0,455.0,523.0
+Lithuania,343,484.0,457.0,524.0
+Lithuania,344,485.0,457.0,527.0
+Lithuania,345,488.0,459.0,528.0
+Lithuania,346,489.0,460.0,530.0
 Lithuania,347,491.0,461.0,
 Lithuania,348,494.0,462.0,
 Lithuania,349,496.0,464.0,
@@ -28430,13 +28430,13 @@ Macao SAR,336,142.0,137.0,132.0
 Macao SAR,337,143.0,137.0,132.0
 Macao SAR,338,143.0,138.0,133.0
 Macao SAR,339,144.0,139.0,133.0
-Macao SAR,340,144.0,140.0,
-Macao SAR,341,145.0,141.0,
-Macao SAR,342,146.0,142.0,
-Macao SAR,343,146.0,143.0,
-Macao SAR,344,148.0,144.0,
-Macao SAR,345,148.0,144.0,
-Macao SAR,346,149.0,144.0,
+Macao SAR,340,144.0,140.0,133.0
+Macao SAR,341,145.0,141.0,134.0
+Macao SAR,342,146.0,142.0,134.0
+Macao SAR,343,146.0,143.0,135.0
+Macao SAR,344,148.0,144.0,135.0
+Macao SAR,345,148.0,144.0,135.0
+Macao SAR,346,149.0,144.0,136.0
 Macao SAR,347,149.0,144.0,
 Macao SAR,348,149.0,144.0,
 Macao SAR,349,150.0,145.0,
@@ -28736,13 +28736,13 @@ Madagascar,336,158.0,159.0,170.0
 Madagascar,337,160.0,159.0,170.0
 Madagascar,338,161.0,159.0,170.0
 Madagascar,339,162.0,160.0,171.0
-Madagascar,340,162.0,161.0,
-Madagascar,341,162.0,161.0,
-Madagascar,342,162.0,162.0,
-Madagascar,343,164.0,163.0,
-Madagascar,344,164.0,163.0,
-Madagascar,345,165.0,165.0,
-Madagascar,346,165.0,165.0,
+Madagascar,340,162.0,161.0,171.0
+Madagascar,341,162.0,161.0,172.0
+Madagascar,342,162.0,162.0,172.0
+Madagascar,343,164.0,163.0,173.0
+Madagascar,344,164.0,163.0,174.0
+Madagascar,345,165.0,165.0,175.0
+Madagascar,346,165.0,165.0,175.0
 Madagascar,347,165.0,165.0,
 Madagascar,348,166.0,165.0,
 Madagascar,349,167.0,166.0,
@@ -29042,13 +29042,13 @@ Malaysia,336,14704.0,15037.0,13990.0
 Malaysia,337,14760.0,15115.0,14042.0
 Malaysia,338,14810.0,15174.0,14093.0
 Malaysia,339,14863.0,15228.0,14138.0
-Malaysia,340,14925.0,15289.0,
-Malaysia,341,14991.0,15348.0,
-Malaysia,342,15051.0,15398.0,
-Malaysia,343,15106.0,15448.0,
-Malaysia,344,15159.0,15499.0,
-Malaysia,345,15215.0,15549.0,
-Malaysia,346,15275.0,15602.0,
+Malaysia,340,14925.0,15289.0,14197.0
+Malaysia,341,14991.0,15348.0,14248.0
+Malaysia,342,15051.0,15398.0,14307.0
+Malaysia,343,15106.0,15448.0,14357.0
+Malaysia,344,15159.0,15499.0,14420.0
+Malaysia,345,15215.0,15549.0,14473.0
+Malaysia,346,15275.0,15602.0,14525.0
 Malaysia,347,15336.0,15655.0,
 Malaysia,348,15396.0,15703.0,
 Malaysia,349,15447.0,15754.0,
@@ -29348,13 +29348,13 @@ Maldives,336,204.0,221.0,229.0
 Maldives,337,207.0,221.0,229.0
 Maldives,338,209.0,222.0,230.0
 Maldives,339,211.0,223.0,230.0
-Maldives,340,212.0,223.0,
-Maldives,341,212.0,223.0,
-Maldives,342,212.0,224.0,
-Maldives,343,214.0,224.0,
-Maldives,344,217.0,224.0,
-Maldives,345,218.0,228.0,
-Maldives,346,220.0,228.0,
+Maldives,340,212.0,223.0,231.0
+Maldives,341,212.0,223.0,231.0
+Maldives,342,212.0,224.0,231.0
+Maldives,343,214.0,224.0,232.0
+Maldives,344,217.0,224.0,232.0
+Maldives,345,218.0,228.0,232.0
+Maldives,346,220.0,228.0,232.0
 Maldives,347,223.0,228.0,
 Maldives,348,223.0,228.0,
 Maldives,349,223.0,229.0,
@@ -29654,13 +29654,13 @@ Malta,336,1098.0,1212.0,1166.0
 Malta,337,1100.0,1222.0,1168.0
 Malta,338,1108.0,1230.0,1174.0
 Malta,339,1114.0,1235.0,1179.0
-Malta,340,1119.0,1242.0,
-Malta,341,1124.0,1244.0,
-Malta,342,1129.0,1251.0,
-Malta,343,1130.0,1255.0,
-Malta,344,1136.0,1260.0,
-Malta,345,1140.0,1264.0,
-Malta,346,1145.0,1271.0,
+Malta,340,1119.0,1242.0,1183.0
+Malta,341,1124.0,1244.0,1188.0
+Malta,342,1129.0,1251.0,1195.0
+Malta,343,1130.0,1255.0,1199.0
+Malta,344,1136.0,1260.0,1208.0
+Malta,345,1140.0,1264.0,1212.0
+Malta,346,1145.0,1271.0,1217.0
 Malta,347,1150.0,1277.0,
 Malta,348,1153.0,1283.0,
 Malta,349,1162.0,1287.0,
@@ -29960,13 +29960,13 @@ Marshall Islands,336,25.0,17.0,17.0
 Marshall Islands,337,25.0,17.0,17.0
 Marshall Islands,338,25.0,17.0,17.0
 Marshall Islands,339,25.0,18.0,17.0
-Marshall Islands,340,25.0,18.0,
-Marshall Islands,341,25.0,18.0,
-Marshall Islands,342,25.0,18.0,
-Marshall Islands,343,25.0,18.0,
-Marshall Islands,344,25.0,18.0,
-Marshall Islands,345,26.0,19.0,
-Marshall Islands,346,26.0,19.0,
+Marshall Islands,340,25.0,18.0,17.0
+Marshall Islands,341,25.0,18.0,17.0
+Marshall Islands,342,25.0,18.0,17.0
+Marshall Islands,343,25.0,18.0,17.0
+Marshall Islands,344,25.0,18.0,17.0
+Marshall Islands,345,26.0,19.0,17.0
+Marshall Islands,346,26.0,19.0,17.0
 Marshall Islands,347,26.0,19.0,
 Marshall Islands,348,26.0,20.0,
 Marshall Islands,349,26.0,20.0,
@@ -30266,13 +30266,13 @@ Martinique,336,163.0,176.0,183.0
 Martinique,337,164.0,176.0,184.0
 Martinique,338,165.0,176.0,185.0
 Martinique,339,166.0,176.0,186.0
-Martinique,340,166.0,176.0,
-Martinique,341,167.0,177.0,
-Martinique,342,168.0,177.0,
-Martinique,343,169.0,178.0,
-Martinique,344,169.0,178.0,
-Martinique,345,170.0,178.0,
-Martinique,346,170.0,179.0,
+Martinique,340,166.0,176.0,187.0
+Martinique,341,167.0,177.0,187.0
+Martinique,342,168.0,177.0,187.0
+Martinique,343,169.0,178.0,189.0
+Martinique,344,169.0,178.0,189.0
+Martinique,345,170.0,178.0,190.0
+Martinique,346,170.0,179.0,191.0
 Martinique,347,170.0,179.0,
 Martinique,348,171.0,179.0,
 Martinique,349,172.0,180.0,
@@ -30572,13 +30572,13 @@ Mauritania,336,177.0,187.0,188.0
 Mauritania,337,177.0,189.0,189.0
 Mauritania,338,179.0,189.0,190.0
 Mauritania,339,179.0,190.0,190.0
-Mauritania,340,179.0,190.0,
-Mauritania,341,180.0,191.0,
-Mauritania,342,180.0,191.0,
-Mauritania,343,181.0,191.0,
-Mauritania,344,182.0,192.0,
-Mauritania,345,182.0,192.0,
-Mauritania,346,182.0,192.0,
+Mauritania,340,179.0,190.0,191.0
+Mauritania,341,180.0,191.0,191.0
+Mauritania,342,180.0,191.0,193.0
+Mauritania,343,181.0,191.0,193.0
+Mauritania,344,182.0,192.0,193.0
+Mauritania,345,182.0,192.0,194.0
+Mauritania,346,182.0,192.0,194.0
 Mauritania,347,183.0,192.0,
 Mauritania,348,184.0,192.0,
 Mauritania,349,185.0,193.0,
@@ -30878,13 +30878,13 @@ Mauritius,336,251.0,288.0,240.0
 Mauritius,337,251.0,288.0,242.0
 Mauritius,338,252.0,288.0,244.0
 Mauritius,339,254.0,288.0,245.0
-Mauritius,340,255.0,289.0,
-Mauritius,341,258.0,292.0,
-Mauritius,342,259.0,293.0,
-Mauritius,343,259.0,294.0,
-Mauritius,344,261.0,295.0,
-Mauritius,345,262.0,296.0,
-Mauritius,346,262.0,299.0,
+Mauritius,340,255.0,289.0,246.0
+Mauritius,341,258.0,292.0,246.0
+Mauritius,342,259.0,293.0,247.0
+Mauritius,343,259.0,294.0,247.0
+Mauritius,344,261.0,295.0,248.0
+Mauritius,345,262.0,296.0,252.0
+Mauritius,346,262.0,299.0,253.0
 Mauritius,347,264.0,301.0,
 Mauritius,348,266.0,301.0,
 Mauritius,349,266.0,302.0,
@@ -31184,13 +31184,13 @@ Mayotte,336,15.0,19.0,18.0
 Mayotte,337,15.0,19.0,18.0
 Mayotte,338,15.0,19.0,18.0
 Mayotte,339,15.0,19.0,18.0
-Mayotte,340,15.0,19.0,
-Mayotte,341,15.0,19.0,
-Mayotte,342,15.0,19.0,
-Mayotte,343,15.0,19.0,
-Mayotte,344,15.0,19.0,
-Mayotte,345,15.0,19.0,
-Mayotte,346,15.0,19.0,
+Mayotte,340,15.0,19.0,18.0
+Mayotte,341,15.0,19.0,18.0
+Mayotte,342,15.0,19.0,18.0
+Mayotte,343,15.0,19.0,18.0
+Mayotte,344,15.0,19.0,18.0
+Mayotte,345,15.0,19.0,18.0
+Mayotte,346,15.0,19.0,18.0
 Mayotte,347,15.0,19.0,
 Mayotte,348,15.0,19.0,
 Mayotte,349,15.0,19.0,
@@ -31490,13 +31490,13 @@ Mexico,336,3355.0,2905.0,2728.0
 Mexico,337,3369.0,2919.0,2737.0
 Mexico,338,3378.0,2936.0,2747.0
 Mexico,339,3386.0,2950.0,2760.0
-Mexico,340,3400.0,2960.0,
-Mexico,341,3405.0,2971.0,
-Mexico,342,3419.0,2986.0,
-Mexico,343,3429.0,2990.0,
-Mexico,344,3447.0,2998.0,
-Mexico,345,3456.0,3019.0,
-Mexico,346,3466.0,3028.0,
+Mexico,340,3400.0,2960.0,2765.0
+Mexico,341,3405.0,2971.0,2778.0
+Mexico,342,3419.0,2986.0,2786.0
+Mexico,343,3429.0,2990.0,2793.0
+Mexico,344,3447.0,2998.0,2802.0
+Mexico,345,3456.0,3019.0,2815.0
+Mexico,346,3466.0,3028.0,2825.0
 Mexico,347,3474.0,3038.0,
 Mexico,348,3482.0,3048.0,
 Mexico,349,3494.0,3056.0,
@@ -31796,13 +31796,13 @@ Micronesia,336,24.0,29.0,24.0
 Micronesia,337,24.0,30.0,24.0
 Micronesia,338,24.0,30.0,24.0
 Micronesia,339,24.0,30.0,24.0
-Micronesia,340,24.0,30.0,
-Micronesia,341,24.0,30.0,
-Micronesia,342,24.0,30.0,
-Micronesia,343,25.0,30.0,
-Micronesia,344,25.0,30.0,
-Micronesia,345,25.0,30.0,
-Micronesia,346,26.0,30.0,
+Micronesia,340,24.0,30.0,25.0
+Micronesia,341,24.0,30.0,25.0
+Micronesia,342,24.0,30.0,25.0
+Micronesia,343,25.0,30.0,25.0
+Micronesia,344,25.0,30.0,25.0
+Micronesia,345,25.0,30.0,25.0
+Micronesia,346,26.0,30.0,25.0
 Micronesia,347,26.0,30.0,
 Micronesia,348,26.0,31.0,
 Micronesia,349,26.0,31.0,
@@ -32102,13 +32102,13 @@ Moldova,336,40.0,37.0,17.0
 Moldova,337,40.0,37.0,17.0
 Moldova,338,40.0,37.0,17.0
 Moldova,339,40.0,38.0,18.0
-Moldova,340,40.0,39.0,
-Moldova,341,40.0,39.0,
-Moldova,342,40.0,39.0,
-Moldova,343,40.0,39.0,
-Moldova,344,40.0,39.0,
-Moldova,345,40.0,39.0,
-Moldova,346,40.0,41.0,
+Moldova,340,40.0,39.0,18.0
+Moldova,341,40.0,39.0,18.0
+Moldova,342,40.0,39.0,18.0
+Moldova,343,40.0,39.0,18.0
+Moldova,344,40.0,39.0,18.0
+Moldova,345,40.0,39.0,18.0
+Moldova,346,40.0,41.0,18.0
 Moldova,347,41.0,41.0,
 Moldova,348,41.0,42.0,
 Moldova,349,41.0,42.0,
@@ -32408,13 +32408,13 @@ Montenegro,336,20.0,14.0,36.0
 Montenegro,337,20.0,14.0,36.0
 Montenegro,338,20.0,14.0,36.0
 Montenegro,339,20.0,14.0,36.0
-Montenegro,340,20.0,14.0,
-Montenegro,341,20.0,14.0,
-Montenegro,342,20.0,14.0,
-Montenegro,343,20.0,14.0,
-Montenegro,344,20.0,14.0,
-Montenegro,345,20.0,14.0,
-Montenegro,346,20.0,14.0,
+Montenegro,340,20.0,14.0,36.0
+Montenegro,341,20.0,14.0,36.0
+Montenegro,342,20.0,14.0,36.0
+Montenegro,343,20.0,14.0,36.0
+Montenegro,344,20.0,14.0,36.0
+Montenegro,345,20.0,14.0,36.0
+Montenegro,346,20.0,14.0,36.0
 Montenegro,347,20.0,14.0,
 Montenegro,348,20.0,14.0,
 Montenegro,349,20.0,14.0,
@@ -32714,13 +32714,13 @@ Montserrat,336,13.0,14.0,18.0
 Montserrat,337,13.0,14.0,18.0
 Montserrat,338,13.0,14.0,18.0
 Montserrat,339,13.0,14.0,18.0
-Montserrat,340,13.0,15.0,
-Montserrat,341,13.0,15.0,
-Montserrat,342,13.0,15.0,
-Montserrat,343,13.0,15.0,
-Montserrat,344,13.0,15.0,
-Montserrat,345,13.0,15.0,
-Montserrat,346,13.0,15.0,
+Montserrat,340,13.0,15.0,18.0
+Montserrat,341,13.0,15.0,18.0
+Montserrat,342,13.0,15.0,18.0
+Montserrat,343,13.0,15.0,18.0
+Montserrat,344,13.0,15.0,18.0
+Montserrat,345,13.0,15.0,18.0
+Montserrat,346,13.0,15.0,19.0
 Montserrat,347,14.0,15.0,
 Montserrat,348,14.0,15.0,
 Montserrat,349,14.0,15.0,
@@ -33020,13 +33020,13 @@ Morocco,336,1626.0,1666.0,1547.0
 Morocco,337,1634.0,1671.0,1554.0
 Morocco,338,1640.0,1675.0,1559.0
 Morocco,339,1644.0,1677.0,1570.0
-Morocco,340,1650.0,1681.0,
-Morocco,341,1656.0,1686.0,
-Morocco,342,1663.0,1694.0,
-Morocco,343,1667.0,1699.0,
-Morocco,344,1671.0,1703.0,
-Morocco,345,1678.0,1705.0,
-Morocco,346,1682.0,1714.0,
+Morocco,340,1650.0,1681.0,1573.0
+Morocco,341,1656.0,1686.0,1578.0
+Morocco,342,1663.0,1694.0,1585.0
+Morocco,343,1667.0,1699.0,1592.0
+Morocco,344,1671.0,1703.0,1597.0
+Morocco,345,1678.0,1705.0,1606.0
+Morocco,346,1682.0,1714.0,1611.0
 Morocco,347,1687.0,1718.0,
 Morocco,348,1691.0,1718.0,
 Morocco,349,1697.0,1725.0,
@@ -33326,13 +33326,13 @@ Mozambique,336,403.0,411.0,361.0
 Mozambique,337,405.0,413.0,364.0
 Mozambique,338,408.0,415.0,367.0
 Mozambique,339,409.0,415.0,367.0
-Mozambique,340,409.0,418.0,
-Mozambique,341,410.0,419.0,
-Mozambique,342,412.0,421.0,
-Mozambique,343,413.0,421.0,
-Mozambique,344,413.0,423.0,
-Mozambique,345,414.0,425.0,
-Mozambique,346,415.0,426.0,
+Mozambique,340,409.0,418.0,367.0
+Mozambique,341,410.0,419.0,368.0
+Mozambique,342,412.0,421.0,371.0
+Mozambique,343,413.0,421.0,371.0
+Mozambique,344,413.0,423.0,375.0
+Mozambique,345,414.0,425.0,375.0
+Mozambique,346,415.0,426.0,375.0
 Mozambique,347,416.0,426.0,
 Mozambique,348,416.0,426.0,
 Mozambique,349,417.0,427.0,
@@ -33632,13 +33632,13 @@ Myanmar,336,398.0,369.0,284.0
 Myanmar,337,399.0,371.0,284.0
 Myanmar,338,400.0,372.0,284.0
 Myanmar,339,401.0,373.0,286.0
-Myanmar,340,403.0,374.0,
-Myanmar,341,406.0,374.0,
-Myanmar,342,408.0,376.0,
-Myanmar,343,408.0,376.0,
-Myanmar,344,409.0,378.0,
-Myanmar,345,411.0,378.0,
-Myanmar,346,412.0,378.0,
+Myanmar,340,403.0,374.0,287.0
+Myanmar,341,406.0,374.0,290.0
+Myanmar,342,408.0,376.0,290.0
+Myanmar,343,408.0,376.0,293.0
+Myanmar,344,409.0,378.0,293.0
+Myanmar,345,411.0,378.0,293.0
+Myanmar,346,412.0,378.0,296.0
 Myanmar,347,413.0,378.0,
 Myanmar,348,416.0,379.0,
 Myanmar,349,417.0,381.0,
@@ -33938,13 +33938,13 @@ Namibia,336,123.0,118.0,118.0
 Namibia,337,123.0,118.0,118.0
 Namibia,338,125.0,119.0,119.0
 Namibia,339,126.0,120.0,119.0
-Namibia,340,127.0,120.0,
-Namibia,341,127.0,121.0,
-Namibia,342,127.0,121.0,
-Namibia,343,128.0,122.0,
-Namibia,344,128.0,122.0,
-Namibia,345,128.0,122.0,
-Namibia,346,129.0,122.0,
+Namibia,340,127.0,120.0,119.0
+Namibia,341,127.0,121.0,120.0
+Namibia,342,127.0,121.0,120.0
+Namibia,343,128.0,122.0,120.0
+Namibia,344,128.0,122.0,121.0
+Namibia,345,128.0,122.0,122.0
+Namibia,346,129.0,122.0,122.0
 Namibia,347,130.0,122.0,
 Namibia,348,130.0,123.0,
 Namibia,349,130.0,123.0,
@@ -34244,13 +34244,13 @@ Nauru,336,4.0,4.0,3.0
 Nauru,337,4.0,4.0,3.0
 Nauru,338,4.0,4.0,3.0
 Nauru,339,4.0,4.0,3.0
-Nauru,340,4.0,4.0,
-Nauru,341,4.0,4.0,
-Nauru,342,4.0,4.0,
-Nauru,343,4.0,4.0,
-Nauru,344,4.0,4.0,
-Nauru,345,4.0,4.0,
-Nauru,346,4.0,4.0,
+Nauru,340,4.0,4.0,3.0
+Nauru,341,4.0,4.0,3.0
+Nauru,342,4.0,4.0,3.0
+Nauru,343,4.0,4.0,3.0
+Nauru,344,4.0,4.0,3.0
+Nauru,345,4.0,4.0,3.0
+Nauru,346,4.0,4.0,3.0
 Nauru,347,4.0,4.0,
 Nauru,348,4.0,4.0,
 Nauru,349,4.0,4.0,
@@ -34550,13 +34550,13 @@ New Caledonia,336,56.0,48.0,52.0
 New Caledonia,337,56.0,49.0,52.0
 New Caledonia,338,56.0,49.0,53.0
 New Caledonia,339,57.0,49.0,53.0
-New Caledonia,340,58.0,49.0,
-New Caledonia,341,58.0,49.0,
-New Caledonia,342,58.0,49.0,
-New Caledonia,343,58.0,49.0,
-New Caledonia,344,58.0,49.0,
-New Caledonia,345,58.0,49.0,
-New Caledonia,346,58.0,49.0,
+New Caledonia,340,58.0,49.0,53.0
+New Caledonia,341,58.0,49.0,53.0
+New Caledonia,342,58.0,49.0,53.0
+New Caledonia,343,58.0,49.0,53.0
+New Caledonia,344,58.0,49.0,53.0
+New Caledonia,345,58.0,49.0,53.0
+New Caledonia,346,58.0,49.0,53.0
 New Caledonia,347,58.0,49.0,
 New Caledonia,348,58.0,49.0,
 New Caledonia,349,58.0,49.0,
@@ -34856,13 +34856,13 @@ New Zealand,336,610.0,623.0,576.0
 New Zealand,337,615.0,625.0,577.0
 New Zealand,338,616.0,626.0,580.0
 New Zealand,339,618.0,627.0,582.0
-New Zealand,340,621.0,629.0,
-New Zealand,341,623.0,631.0,
-New Zealand,342,627.0,634.0,
-New Zealand,343,628.0,635.0,
-New Zealand,344,629.0,639.0,
-New Zealand,345,630.0,641.0,
-New Zealand,346,633.0,643.0,
+New Zealand,340,621.0,629.0,583.0
+New Zealand,341,623.0,631.0,586.0
+New Zealand,342,627.0,634.0,589.0
+New Zealand,343,628.0,635.0,591.0
+New Zealand,344,629.0,639.0,595.0
+New Zealand,345,630.0,641.0,596.0
+New Zealand,346,633.0,643.0,597.0
 New Zealand,347,633.0,644.0,
 New Zealand,348,636.0,648.0,
 New Zealand,349,637.0,650.0,
@@ -35162,13 +35162,13 @@ Nicaragua,336,130.0,119.0,139.0
 Nicaragua,337,130.0,119.0,140.0
 Nicaragua,338,130.0,119.0,141.0
 Nicaragua,339,130.0,119.0,142.0
-Nicaragua,340,131.0,119.0,
-Nicaragua,341,132.0,121.0,
-Nicaragua,342,132.0,121.0,
-Nicaragua,343,132.0,121.0,
-Nicaragua,344,133.0,121.0,
-Nicaragua,345,133.0,121.0,
-Nicaragua,346,133.0,121.0,
+Nicaragua,340,131.0,119.0,142.0
+Nicaragua,341,132.0,121.0,143.0
+Nicaragua,342,132.0,121.0,144.0
+Nicaragua,343,132.0,121.0,144.0
+Nicaragua,344,133.0,121.0,144.0
+Nicaragua,345,133.0,121.0,144.0
+Nicaragua,346,133.0,121.0,145.0
 Nicaragua,347,134.0,121.0,
 Nicaragua,348,134.0,121.0,
 Nicaragua,349,134.0,122.0,
@@ -35468,13 +35468,13 @@ Nigeria,336,1548.0,1517.0,1204.0
 Nigeria,337,1553.0,1526.0,1211.0
 Nigeria,338,1558.0,1533.0,1216.0
 Nigeria,339,1567.0,1540.0,1221.0
-Nigeria,340,1574.0,1548.0,
-Nigeria,341,1582.0,1557.0,
-Nigeria,342,1590.0,1566.0,
-Nigeria,343,1597.0,1569.0,
-Nigeria,344,1608.0,1573.0,
-Nigeria,345,1614.0,1585.0,
-Nigeria,346,1622.0,1590.0,
+Nigeria,340,1574.0,1548.0,1225.0
+Nigeria,341,1582.0,1557.0,1229.0
+Nigeria,342,1590.0,1566.0,1233.0
+Nigeria,343,1597.0,1569.0,1241.0
+Nigeria,344,1608.0,1573.0,1248.0
+Nigeria,345,1614.0,1585.0,1250.0
+Nigeria,346,1622.0,1590.0,1256.0
 Nigeria,347,1626.0,1596.0,
 Nigeria,348,1632.0,1604.0,
 Nigeria,349,1637.0,1608.0,
@@ -35774,13 +35774,13 @@ Northern Mariana Islands,336,31.0,29.0,22.0
 Northern Mariana Islands,337,31.0,29.0,22.0
 Northern Mariana Islands,338,31.0,29.0,22.0
 Northern Mariana Islands,339,31.0,29.0,22.0
-Northern Mariana Islands,340,31.0,29.0,
-Northern Mariana Islands,341,32.0,29.0,
-Northern Mariana Islands,342,32.0,29.0,
-Northern Mariana Islands,343,32.0,29.0,
-Northern Mariana Islands,344,32.0,29.0,
-Northern Mariana Islands,345,32.0,29.0,
-Northern Mariana Islands,346,32.0,29.0,
+Northern Mariana Islands,340,31.0,29.0,22.0
+Northern Mariana Islands,341,32.0,29.0,22.0
+Northern Mariana Islands,342,32.0,29.0,22.0
+Northern Mariana Islands,343,32.0,29.0,22.0
+Northern Mariana Islands,344,32.0,29.0,22.0
+Northern Mariana Islands,345,32.0,29.0,22.0
+Northern Mariana Islands,346,32.0,29.0,23.0
 Northern Mariana Islands,347,32.0,29.0,
 Northern Mariana Islands,348,32.0,29.0,
 Northern Mariana Islands,349,32.0,29.0,
@@ -36080,13 +36080,13 @@ Norway,336,4467.0,4454.0,4582.0
 Norway,337,4485.0,4474.0,4602.0
 Norway,338,4503.0,4495.0,4617.0
 Norway,339,4518.0,4506.0,4636.0
-Norway,340,4534.0,4519.0,
-Norway,341,4554.0,4543.0,
-Norway,342,4569.0,4559.0,
-Norway,343,4579.0,4574.0,
-Norway,344,4596.0,4590.0,
-Norway,345,4603.0,4611.0,
-Norway,346,4623.0,4624.0,
+Norway,340,4534.0,4519.0,4654.0
+Norway,341,4554.0,4543.0,4666.0
+Norway,342,4569.0,4559.0,4680.0
+Norway,343,4579.0,4574.0,4697.0
+Norway,344,4596.0,4590.0,4717.0
+Norway,345,4603.0,4611.0,4734.0
+Norway,346,4623.0,4624.0,4747.0
 Norway,347,4641.0,4641.0,
 Norway,348,4653.0,4658.0,
 Norway,349,4673.0,4677.0,
@@ -36386,13 +36386,13 @@ Oman,336,1084.0,1072.0,989.0
 Oman,337,1088.0,1078.0,992.0
 Oman,338,1092.0,1082.0,997.0
 Oman,339,1095.0,1084.0,1000.0
-Oman,340,1098.0,1086.0,
-Oman,341,1102.0,1094.0,
-Oman,342,1107.0,1099.0,
-Oman,343,1109.0,1104.0,
-Oman,344,1115.0,1105.0,
-Oman,345,1119.0,1113.0,
-Oman,346,1124.0,1117.0,
+Oman,340,1098.0,1086.0,1003.0
+Oman,341,1102.0,1094.0,1009.0
+Oman,342,1107.0,1099.0,1012.0
+Oman,343,1109.0,1104.0,1016.0
+Oman,344,1115.0,1105.0,1021.0
+Oman,345,1119.0,1113.0,1026.0
+Oman,346,1124.0,1117.0,1033.0
 Oman,347,1128.0,1119.0,
 Oman,348,1133.0,1119.0,
 Oman,349,1134.0,1119.0,
@@ -36692,13 +36692,13 @@ Pakistan,336,411.0,361.0,581.0
 Pakistan,337,411.0,364.0,582.0
 Pakistan,338,412.0,366.0,588.0
 Pakistan,339,413.0,366.0,590.0
-Pakistan,340,413.0,368.0,
-Pakistan,341,413.0,372.0,
-Pakistan,342,415.0,378.0,
-Pakistan,343,415.0,378.0,
-Pakistan,344,415.0,378.0,
-Pakistan,345,418.0,379.0,
-Pakistan,346,420.0,380.0,
+Pakistan,340,413.0,368.0,592.0
+Pakistan,341,413.0,372.0,594.0
+Pakistan,342,415.0,378.0,597.0
+Pakistan,343,415.0,378.0,598.0
+Pakistan,344,415.0,378.0,598.0
+Pakistan,345,418.0,379.0,600.0
+Pakistan,346,420.0,380.0,605.0
 Pakistan,347,421.0,380.0,
 Pakistan,348,424.0,380.0,
 Pakistan,349,424.0,382.0,
@@ -36998,13 +36998,13 @@ Palau,336,7.0,7.0,6.0
 Palau,337,8.0,7.0,6.0
 Palau,338,9.0,7.0,6.0
 Palau,339,9.0,7.0,6.0
-Palau,340,9.0,7.0,
-Palau,341,9.0,7.0,
-Palau,342,9.0,7.0,
-Palau,343,9.0,7.0,
-Palau,344,9.0,7.0,
-Palau,345,9.0,7.0,
-Palau,346,9.0,7.0,
+Palau,340,9.0,7.0,6.0
+Palau,341,9.0,7.0,7.0
+Palau,342,9.0,7.0,7.0
+Palau,343,9.0,7.0,7.0
+Palau,344,9.0,7.0,7.0
+Palau,345,9.0,7.0,7.0
+Palau,346,9.0,7.0,7.0
 Palau,347,9.0,7.0,
 Palau,348,9.0,7.0,
 Palau,349,9.0,7.0,
@@ -37304,13 +37304,13 @@ Panama,336,2577.0,2640.0,2796.0
 Panama,337,2592.0,2656.0,2806.0
 Panama,338,2597.0,2666.0,2815.0
 Panama,339,2607.0,2682.0,2820.0
-Panama,340,2618.0,2698.0,
-Panama,341,2625.0,2704.0,
-Panama,342,2640.0,2713.0,
-Panama,343,2646.0,2727.0,
-Panama,344,2661.0,2738.0,
-Panama,345,2667.0,2748.0,
-Panama,346,2682.0,2757.0,
+Panama,340,2618.0,2698.0,2832.0
+Panama,341,2625.0,2704.0,2845.0
+Panama,342,2640.0,2713.0,2854.0
+Panama,343,2646.0,2727.0,2865.0
+Panama,344,2661.0,2738.0,2874.0
+Panama,345,2667.0,2748.0,2883.0
+Panama,346,2682.0,2757.0,2895.0
 Panama,347,2694.0,2765.0,
 Panama,348,2703.0,2774.0,
 Panama,349,2716.0,2784.0,
@@ -37610,13 +37610,13 @@ Papua New Guinea,336,416.0,383.0,328.0
 Papua New Guinea,337,419.0,386.0,330.0
 Papua New Guinea,338,420.0,387.0,332.0
 Papua New Guinea,339,423.0,387.0,332.0
-Papua New Guinea,340,423.0,388.0,
-Papua New Guinea,341,423.0,390.0,
-Papua New Guinea,342,426.0,392.0,
-Papua New Guinea,343,427.0,392.0,
-Papua New Guinea,344,427.0,394.0,
-Papua New Guinea,345,429.0,396.0,
-Papua New Guinea,346,429.0,397.0,
+Papua New Guinea,340,423.0,388.0,334.0
+Papua New Guinea,341,423.0,390.0,335.0
+Papua New Guinea,342,426.0,392.0,335.0
+Papua New Guinea,343,427.0,392.0,335.0
+Papua New Guinea,344,427.0,394.0,339.0
+Papua New Guinea,345,429.0,396.0,340.0
+Papua New Guinea,346,429.0,397.0,340.0
 Papua New Guinea,347,430.0,397.0,
 Papua New Guinea,348,432.0,400.0,
 Papua New Guinea,349,432.0,400.0,
@@ -37916,13 +37916,13 @@ Peru,336,1147.0,1039.0,1030.0
 Peru,337,1149.0,1047.0,1033.0
 Peru,338,1153.0,1050.0,1036.0
 Peru,339,1157.0,1055.0,1043.0
-Peru,340,1160.0,1059.0,
-Peru,341,1166.0,1063.0,
-Peru,342,1171.0,1070.0,
-Peru,343,1175.0,1071.0,
-Peru,344,1182.0,1071.0,
-Peru,345,1185.0,1076.0,
-Peru,346,1188.0,1080.0,
+Peru,340,1160.0,1059.0,1048.0
+Peru,341,1166.0,1063.0,1052.0
+Peru,342,1171.0,1070.0,1053.0
+Peru,343,1175.0,1071.0,1059.0
+Peru,344,1182.0,1071.0,1063.0
+Peru,345,1185.0,1076.0,1070.0
+Peru,346,1188.0,1080.0,1074.0
 Peru,347,1194.0,1083.0,
 Peru,348,1198.0,1085.0,
 Peru,349,1203.0,1089.0,
@@ -38222,13 +38222,13 @@ Philippines,336,4330.0,3549.0,4018.0
 Philippines,337,4347.0,3568.0,4037.0
 Philippines,338,4364.0,3589.0,4052.0
 Philippines,339,4374.0,3602.0,4071.0
-Philippines,340,4392.0,3613.0,
-Philippines,341,4407.0,3626.0,
-Philippines,342,4425.0,3637.0,
-Philippines,343,4440.0,3645.0,
-Philippines,344,4457.0,3651.0,
-Philippines,345,4476.0,3673.0,
-Philippines,346,4495.0,3682.0,
+Philippines,340,4392.0,3613.0,4088.0
+Philippines,341,4407.0,3626.0,4103.0
+Philippines,342,4425.0,3637.0,4119.0
+Philippines,343,4440.0,3645.0,4133.0
+Philippines,344,4457.0,3651.0,4141.0
+Philippines,345,4476.0,3673.0,4152.0
+Philippines,346,4495.0,3682.0,4165.0
 Philippines,347,4508.0,3694.0,
 Philippines,348,4527.0,3707.0,
 Philippines,349,4537.0,3717.0,
@@ -38528,13 +38528,13 @@ Poland,336,1403.0,1343.0,1341.0
 Poland,337,1408.0,1350.0,1346.0
 Poland,338,1412.0,1353.0,1351.0
 Poland,339,1418.0,1360.0,1357.0
-Poland,340,1421.0,1367.0,
-Poland,341,1428.0,1374.0,
-Poland,342,1435.0,1380.0,
-Poland,343,1439.0,1387.0,
-Poland,344,1443.0,1394.0,
-Poland,345,1450.0,1398.0,
-Poland,346,1453.0,1402.0,
+Poland,340,1421.0,1367.0,1367.0
+Poland,341,1428.0,1374.0,1369.0
+Poland,342,1435.0,1380.0,1374.0
+Poland,343,1439.0,1387.0,1380.0
+Poland,344,1443.0,1394.0,1385.0
+Poland,345,1450.0,1398.0,1391.0
+Poland,346,1453.0,1402.0,1394.0
 Poland,347,1461.0,1406.0,
 Poland,348,1466.0,1415.0,
 Poland,349,1473.0,1417.0,
@@ -38834,13 +38834,13 @@ Portugal,336,1624.0,1532.0,1615.0
 Portugal,337,1627.0,1534.0,1626.0
 Portugal,338,1633.0,1534.0,1628.0
 Portugal,339,1638.0,1536.0,1634.0
-Portugal,340,1646.0,1545.0,
-Portugal,341,1655.0,1548.0,
-Portugal,342,1659.0,1553.0,
-Portugal,343,1664.0,1553.0,
-Portugal,344,1671.0,1554.0,
-Portugal,345,1676.0,1564.0,
-Portugal,346,1682.0,1568.0,
+Portugal,340,1646.0,1545.0,1639.0
+Portugal,341,1655.0,1548.0,1645.0
+Portugal,342,1659.0,1553.0,1650.0
+Portugal,343,1664.0,1553.0,1654.0
+Portugal,344,1671.0,1554.0,1664.0
+Portugal,345,1676.0,1564.0,1667.0
+Portugal,346,1682.0,1568.0,1676.0
 Portugal,347,1686.0,1572.0,
 Portugal,348,1692.0,1573.0,
 Portugal,349,1698.0,1580.0,
@@ -39140,13 +39140,13 @@ Puerto Rico,336,352.0,183.0,215.0
 Puerto Rico,337,355.0,183.0,215.0
 Puerto Rico,338,356.0,183.0,215.0
 Puerto Rico,339,358.0,183.0,216.0
-Puerto Rico,340,360.0,183.0,
-Puerto Rico,341,361.0,184.0,
-Puerto Rico,342,362.0,186.0,
-Puerto Rico,343,362.0,186.0,
-Puerto Rico,344,362.0,188.0,
-Puerto Rico,345,362.0,189.0,
-Puerto Rico,346,362.0,189.0,
+Puerto Rico,340,360.0,183.0,217.0
+Puerto Rico,341,361.0,184.0,217.0
+Puerto Rico,342,362.0,186.0,218.0
+Puerto Rico,343,362.0,186.0,218.0
+Puerto Rico,344,362.0,188.0,221.0
+Puerto Rico,345,362.0,189.0,223.0
+Puerto Rico,346,362.0,189.0,224.0
 Puerto Rico,347,362.0,190.0,
 Puerto Rico,348,363.0,190.0,
 Puerto Rico,349,365.0,191.0,
@@ -39446,13 +39446,13 @@ Qatar,336,1720.0,1428.0,300.0
 Qatar,337,1724.0,1433.0,300.0
 Qatar,338,1728.0,1436.0,301.0
 Qatar,339,1737.0,1438.0,301.0
-Qatar,340,1741.0,1442.0,
-Qatar,341,1742.0,1448.0,
-Qatar,342,1750.0,1451.0,
-Qatar,343,1755.0,1453.0,
-Qatar,344,1759.0,1454.0,
-Qatar,345,1760.0,1457.0,
-Qatar,346,1762.0,1460.0,
+Qatar,340,1741.0,1442.0,302.0
+Qatar,341,1742.0,1448.0,302.0
+Qatar,342,1750.0,1451.0,303.0
+Qatar,343,1755.0,1453.0,303.0
+Qatar,344,1759.0,1454.0,304.0
+Qatar,345,1760.0,1457.0,304.0
+Qatar,346,1762.0,1460.0,304.0
 Qatar,347,1762.0,1463.0,
 Qatar,348,1765.0,1465.0,
 Qatar,349,1768.0,1468.0,
@@ -39752,13 +39752,13 @@ Republic of Congo,336,71.0,99.0,126.0
 Republic of Congo,337,72.0,99.0,127.0
 Republic of Congo,338,72.0,99.0,127.0
 Republic of Congo,339,72.0,99.0,129.0
-Republic of Congo,340,72.0,99.0,
-Republic of Congo,341,72.0,99.0,
-Republic of Congo,342,72.0,99.0,
-Republic of Congo,343,72.0,99.0,
-Republic of Congo,344,72.0,99.0,
-Republic of Congo,345,73.0,99.0,
-Republic of Congo,346,73.0,100.0,
+Republic of Congo,340,72.0,99.0,129.0
+Republic of Congo,341,72.0,99.0,130.0
+Republic of Congo,342,72.0,99.0,131.0
+Republic of Congo,343,72.0,99.0,132.0
+Republic of Congo,344,72.0,99.0,132.0
+Republic of Congo,345,73.0,99.0,133.0
+Republic of Congo,346,73.0,100.0,134.0
 Republic of Congo,347,73.0,100.0,
 Republic of Congo,348,73.0,101.0,
 Republic of Congo,349,73.0,101.0,
@@ -40058,13 +40058,13 @@ Republic of Korea,336,0.0,0.0,3.0
 Republic of Korea,337,0.0,0.0,3.0
 Republic of Korea,338,0.0,0.0,3.0
 Republic of Korea,339,0.0,0.0,3.0
-Republic of Korea,340,0.0,0.0,
-Republic of Korea,341,0.0,0.0,
-Republic of Korea,342,0.0,0.0,
-Republic of Korea,343,0.0,0.0,
-Republic of Korea,344,0.0,0.0,
-Republic of Korea,345,0.0,0.0,
-Republic of Korea,346,0.0,0.0,
+Republic of Korea,340,0.0,0.0,3.0
+Republic of Korea,341,0.0,0.0,3.0
+Republic of Korea,342,0.0,0.0,3.0
+Republic of Korea,343,0.0,0.0,3.0
+Republic of Korea,344,0.0,0.0,3.0
+Republic of Korea,345,0.0,0.0,3.0
+Republic of Korea,346,0.0,0.0,3.0
 Republic of Korea,347,0.0,0.0,
 Republic of Korea,348,0.0,0.0,
 Republic of Korea,349,0.0,0.0,
@@ -40364,13 +40364,13 @@ Romania,336,673.0,502.0,491.0
 Romania,337,674.0,505.0,493.0
 Romania,338,677.0,506.0,495.0
 Romania,339,678.0,507.0,498.0
-Romania,340,679.0,507.0,
-Romania,341,682.0,507.0,
-Romania,342,683.0,507.0,
-Romania,343,684.0,512.0,
-Romania,344,686.0,516.0,
-Romania,345,687.0,518.0,
-Romania,346,689.0,519.0,
+Romania,340,679.0,507.0,501.0
+Romania,341,682.0,507.0,505.0
+Romania,342,683.0,507.0,507.0
+Romania,343,684.0,512.0,509.0
+Romania,344,686.0,516.0,510.0
+Romania,345,687.0,518.0,513.0
+Romania,346,689.0,519.0,515.0
 Romania,347,690.0,523.0,
 Romania,348,695.0,523.0,
 Romania,349,696.0,523.0,
@@ -40670,13 +40670,13 @@ Russian Federation,336,8548.0,6939.0,4933.0
 Russian Federation,337,8576.0,6963.0,4942.0
 Russian Federation,338,8603.0,6990.0,4966.0
 Russian Federation,339,8645.0,7018.0,4979.0
-Russian Federation,340,8670.0,7047.0,
-Russian Federation,341,8708.0,7072.0,
-Russian Federation,342,8735.0,7090.0,
-Russian Federation,343,8759.0,7111.0,
-Russian Federation,344,8796.0,7125.0,
-Russian Federation,345,8816.0,7140.0,
-Russian Federation,346,8846.0,7153.0,
+Russian Federation,340,8670.0,7047.0,4994.0
+Russian Federation,341,8708.0,7072.0,5012.0
+Russian Federation,342,8735.0,7090.0,5020.0
+Russian Federation,343,8759.0,7111.0,5030.0
+Russian Federation,344,8796.0,7125.0,5045.0
+Russian Federation,345,8816.0,7140.0,5059.0
+Russian Federation,346,8846.0,7153.0,5073.0
 Russian Federation,347,8876.0,7178.0,
 Russian Federation,348,8896.0,7197.0,
 Russian Federation,349,8921.0,7209.0,
@@ -40976,13 +40976,13 @@ Réunion,336,42.0,36.0,37.0
 Réunion,337,42.0,36.0,37.0
 Réunion,338,42.0,36.0,37.0
 Réunion,339,42.0,36.0,37.0
-Réunion,340,42.0,37.0,
-Réunion,341,42.0,37.0,
-Réunion,342,42.0,37.0,
-Réunion,343,43.0,37.0,
-Réunion,344,43.0,37.0,
-Réunion,345,43.0,37.0,
-Réunion,346,43.0,37.0,
+Réunion,340,42.0,37.0,37.0
+Réunion,341,42.0,37.0,37.0
+Réunion,342,42.0,37.0,37.0
+Réunion,343,43.0,37.0,38.0
+Réunion,344,43.0,37.0,38.0
+Réunion,345,43.0,37.0,38.0
+Réunion,346,43.0,37.0,38.0
 Réunion,347,43.0,38.0,
 Réunion,348,43.0,38.0,
 Réunion,349,44.0,39.0,
@@ -41282,13 +41282,13 @@ Saint Martin,336,36.0,43.0,36.0
 Saint Martin,337,36.0,43.0,37.0
 Saint Martin,338,36.0,44.0,37.0
 Saint Martin,339,37.0,44.0,37.0
-Saint Martin,340,37.0,44.0,
-Saint Martin,341,37.0,44.0,
-Saint Martin,342,37.0,45.0,
-Saint Martin,343,37.0,45.0,
-Saint Martin,344,37.0,45.0,
-Saint Martin,345,37.0,45.0,
-Saint Martin,346,38.0,45.0,
+Saint Martin,340,37.0,44.0,37.0
+Saint Martin,341,37.0,44.0,37.0
+Saint Martin,342,37.0,45.0,37.0
+Saint Martin,343,37.0,45.0,37.0
+Saint Martin,344,37.0,45.0,38.0
+Saint Martin,345,37.0,45.0,38.0
+Saint Martin,346,38.0,45.0,38.0
 Saint Martin,347,38.0,45.0,
 Saint Martin,348,38.0,45.0,
 Saint Martin,349,38.0,45.0,
@@ -41588,13 +41588,13 @@ Saint-Barthélemy,336,46.0,38.0,46.0
 Saint-Barthélemy,337,46.0,39.0,46.0
 Saint-Barthélemy,338,46.0,39.0,47.0
 Saint-Barthélemy,339,46.0,39.0,47.0
-Saint-Barthélemy,340,47.0,40.0,
-Saint-Barthélemy,341,47.0,40.0,
-Saint-Barthélemy,342,47.0,40.0,
-Saint-Barthélemy,343,47.0,40.0,
-Saint-Barthélemy,344,48.0,40.0,
-Saint-Barthélemy,345,48.0,40.0,
-Saint-Barthélemy,346,48.0,41.0,
+Saint-Barthélemy,340,47.0,40.0,47.0
+Saint-Barthélemy,341,47.0,40.0,47.0
+Saint-Barthélemy,342,47.0,40.0,47.0
+Saint-Barthélemy,343,47.0,40.0,47.0
+Saint-Barthélemy,344,48.0,40.0,48.0
+Saint-Barthélemy,345,48.0,40.0,49.0
+Saint-Barthélemy,346,48.0,41.0,49.0
 Saint-Barthélemy,347,48.0,41.0,
 Saint-Barthélemy,348,48.0,41.0,
 Saint-Barthélemy,349,48.0,41.0,
@@ -41894,13 +41894,13 @@ Samoa,336,23.0,19.0,20.0
 Samoa,337,23.0,20.0,20.0
 Samoa,338,23.0,20.0,20.0
 Samoa,339,23.0,20.0,20.0
-Samoa,340,23.0,20.0,
-Samoa,341,23.0,20.0,
-Samoa,342,23.0,20.0,
-Samoa,343,23.0,20.0,
-Samoa,344,23.0,20.0,
-Samoa,345,23.0,20.0,
-Samoa,346,23.0,21.0,
+Samoa,340,23.0,20.0,20.0
+Samoa,341,23.0,20.0,20.0
+Samoa,342,23.0,20.0,20.0
+Samoa,343,23.0,20.0,20.0
+Samoa,344,23.0,20.0,20.0
+Samoa,345,23.0,20.0,20.0
+Samoa,346,23.0,21.0,20.0
 Samoa,347,23.0,21.0,
 Samoa,348,23.0,21.0,
 Samoa,349,23.0,21.0,
@@ -42200,13 +42200,13 @@ Saudi Arabia,336,4543.0,3983.0,1999.0
 Saudi Arabia,337,4553.0,4001.0,2001.0
 Saudi Arabia,338,4571.0,4012.0,2002.0
 Saudi Arabia,339,4582.0,4019.0,2003.0
-Saudi Arabia,340,4594.0,4028.0,
-Saudi Arabia,341,4609.0,4046.0,
-Saudi Arabia,342,4631.0,4051.0,
-Saudi Arabia,343,4649.0,4056.0,
-Saudi Arabia,344,4664.0,4064.0,
-Saudi Arabia,345,4677.0,4074.0,
-Saudi Arabia,346,4692.0,4087.0,
+Saudi Arabia,340,4594.0,4028.0,2009.0
+Saudi Arabia,341,4609.0,4046.0,2011.0
+Saudi Arabia,342,4631.0,4051.0,2013.0
+Saudi Arabia,343,4649.0,4056.0,2014.0
+Saudi Arabia,344,4664.0,4064.0,2015.0
+Saudi Arabia,345,4677.0,4074.0,2015.0
+Saudi Arabia,346,4692.0,4087.0,2016.0
 Saudi Arabia,347,4709.0,4091.0,
 Saudi Arabia,348,4724.0,4098.0,
 Saudi Arabia,349,4733.0,4109.0,
@@ -42506,13 +42506,13 @@ Senegal,336,237.0,247.0,213.0
 Senegal,337,237.0,248.0,214.0
 Senegal,338,238.0,248.0,214.0
 Senegal,339,239.0,249.0,215.0
-Senegal,340,240.0,249.0,
-Senegal,341,240.0,249.0,
-Senegal,342,240.0,250.0,
-Senegal,343,242.0,250.0,
-Senegal,344,243.0,251.0,
-Senegal,345,244.0,252.0,
-Senegal,346,245.0,252.0,
+Senegal,340,240.0,249.0,215.0
+Senegal,341,240.0,249.0,215.0
+Senegal,342,240.0,250.0,215.0
+Senegal,343,242.0,250.0,215.0
+Senegal,344,243.0,251.0,217.0
+Senegal,345,244.0,252.0,217.0
+Senegal,346,245.0,252.0,217.0
 Senegal,347,245.0,252.0,
 Senegal,348,246.0,252.0,
 Senegal,349,247.0,252.0,
@@ -42812,13 +42812,13 @@ Seychelles,336,20.0,21.0,25.0
 Seychelles,337,20.0,21.0,25.0
 Seychelles,338,20.0,21.0,25.0
 Seychelles,339,20.0,21.0,25.0
-Seychelles,340,20.0,21.0,
-Seychelles,341,20.0,21.0,
-Seychelles,342,20.0,21.0,
-Seychelles,343,20.0,21.0,
-Seychelles,344,20.0,21.0,
-Seychelles,345,20.0,22.0,
-Seychelles,346,20.0,22.0,
+Seychelles,340,20.0,21.0,25.0
+Seychelles,341,20.0,21.0,25.0
+Seychelles,342,20.0,21.0,25.0
+Seychelles,343,20.0,21.0,25.0
+Seychelles,344,20.0,21.0,25.0
+Seychelles,345,20.0,22.0,26.0
+Seychelles,346,20.0,22.0,26.0
 Seychelles,347,20.0,22.0,
 Seychelles,348,20.0,22.0,
 Seychelles,349,20.0,22.0,
@@ -43118,13 +43118,13 @@ Sierra Leone,336,86.0,98.0,89.0
 Sierra Leone,337,86.0,99.0,90.0
 Sierra Leone,338,87.0,99.0,90.0
 Sierra Leone,339,88.0,99.0,91.0
-Sierra Leone,340,88.0,99.0,
-Sierra Leone,341,88.0,100.0,
-Sierra Leone,342,89.0,100.0,
-Sierra Leone,343,89.0,100.0,
-Sierra Leone,344,90.0,101.0,
-Sierra Leone,345,90.0,101.0,
-Sierra Leone,346,90.0,102.0,
+Sierra Leone,340,88.0,99.0,92.0
+Sierra Leone,341,88.0,100.0,92.0
+Sierra Leone,342,89.0,100.0,94.0
+Sierra Leone,343,89.0,100.0,95.0
+Sierra Leone,344,90.0,101.0,95.0
+Sierra Leone,345,90.0,101.0,96.0
+Sierra Leone,346,90.0,102.0,96.0
 Sierra Leone,347,91.0,103.0,
 Sierra Leone,348,92.0,104.0,
 Sierra Leone,349,92.0,104.0,
@@ -43424,13 +43424,13 @@ Singapore,336,23352.0,24141.0,21742.0
 Singapore,337,23462.0,24271.0,21821.0
 Singapore,338,23539.0,24367.0,21914.0
 Singapore,339,23626.0,24463.0,21972.0
-Singapore,340,23704.0,24562.0,
-Singapore,341,23784.0,24661.0,
-Singapore,342,23876.0,24745.0,
-Singapore,343,23940.0,24837.0,
-Singapore,344,24033.0,24934.0,
-Singapore,345,24123.0,25026.0,
-Singapore,346,24219.0,25111.0,
+Singapore,340,23704.0,24562.0,22055.0
+Singapore,341,23784.0,24661.0,22126.0
+Singapore,342,23876.0,24745.0,22240.0
+Singapore,343,23940.0,24837.0,22325.0
+Singapore,344,24033.0,24934.0,22400.0
+Singapore,345,24123.0,25026.0,22482.0
+Singapore,346,24219.0,25111.0,22565.0
 Singapore,347,24305.0,25226.0,
 Singapore,348,24395.0,25323.0,
 Singapore,349,24478.0,25410.0,
@@ -43730,13 +43730,13 @@ Sint Maarten,336,62.0,49.0,51.0
 Sint Maarten,337,62.0,49.0,51.0
 Sint Maarten,338,62.0,49.0,52.0
 Sint Maarten,339,63.0,49.0,52.0
-Sint Maarten,340,63.0,50.0,
-Sint Maarten,341,63.0,50.0,
-Sint Maarten,342,64.0,51.0,
-Sint Maarten,343,65.0,51.0,
-Sint Maarten,344,65.0,51.0,
-Sint Maarten,345,65.0,51.0,
-Sint Maarten,346,65.0,51.0,
+Sint Maarten,340,63.0,50.0,52.0
+Sint Maarten,341,63.0,50.0,52.0
+Sint Maarten,342,64.0,51.0,52.0
+Sint Maarten,343,65.0,51.0,52.0
+Sint Maarten,344,65.0,51.0,52.0
+Sint Maarten,345,65.0,51.0,54.0
+Sint Maarten,346,65.0,51.0,54.0
 Sint Maarten,347,66.0,51.0,
 Sint Maarten,348,66.0,51.0,
 Sint Maarten,349,67.0,51.0,
@@ -44036,13 +44036,13 @@ Slovenia,336,161.0,138.0,133.0
 Slovenia,337,162.0,139.0,133.0
 Slovenia,338,163.0,140.0,133.0
 Slovenia,339,163.0,140.0,133.0
-Slovenia,340,163.0,141.0,
-Slovenia,341,164.0,141.0,
-Slovenia,342,164.0,142.0,
-Slovenia,343,164.0,143.0,
-Slovenia,344,166.0,143.0,
-Slovenia,345,166.0,144.0,
-Slovenia,346,166.0,145.0,
+Slovenia,340,163.0,141.0,134.0
+Slovenia,341,164.0,141.0,134.0
+Slovenia,342,164.0,142.0,135.0
+Slovenia,343,164.0,143.0,136.0
+Slovenia,344,166.0,143.0,136.0
+Slovenia,345,166.0,144.0,137.0
+Slovenia,346,166.0,145.0,137.0
 Slovenia,347,168.0,145.0,
 Slovenia,348,169.0,145.0,
 Slovenia,349,169.0,145.0,
@@ -44342,13 +44342,13 @@ Solomon Islands,336,40.0,45.0,38.0
 Solomon Islands,337,40.0,46.0,38.0
 Solomon Islands,338,40.0,46.0,38.0
 Solomon Islands,339,40.0,47.0,38.0
-Solomon Islands,340,40.0,47.0,
-Solomon Islands,341,40.0,47.0,
-Solomon Islands,342,40.0,47.0,
-Solomon Islands,343,41.0,47.0,
-Solomon Islands,344,41.0,47.0,
-Solomon Islands,345,41.0,47.0,
-Solomon Islands,346,41.0,48.0,
+Solomon Islands,340,40.0,47.0,40.0
+Solomon Islands,341,40.0,47.0,40.0
+Solomon Islands,342,40.0,47.0,40.0
+Solomon Islands,343,41.0,47.0,40.0
+Solomon Islands,344,41.0,47.0,40.0
+Solomon Islands,345,41.0,47.0,40.0
+Solomon Islands,346,41.0,48.0,40.0
 Solomon Islands,347,42.0,48.0,
 Solomon Islands,348,42.0,48.0,
 Solomon Islands,349,42.0,48.0,
@@ -44648,13 +44648,13 @@ Somalia,336,94.0,85.0,69.0
 Somalia,337,94.0,85.0,70.0
 Somalia,338,94.0,85.0,70.0
 Somalia,339,94.0,85.0,71.0
-Somalia,340,94.0,85.0,
-Somalia,341,94.0,85.0,
-Somalia,342,94.0,85.0,
-Somalia,343,94.0,85.0,
-Somalia,344,94.0,86.0,
-Somalia,345,94.0,86.0,
-Somalia,346,94.0,87.0,
+Somalia,340,94.0,85.0,72.0
+Somalia,341,94.0,85.0,72.0
+Somalia,342,94.0,85.0,73.0
+Somalia,343,94.0,85.0,74.0
+Somalia,344,94.0,86.0,74.0
+Somalia,345,94.0,86.0,74.0
+Somalia,346,94.0,87.0,74.0
 Somalia,347,94.0,88.0,
 Somalia,348,95.0,88.0,
 Somalia,349,95.0,89.0,
@@ -44954,13 +44954,13 @@ South Africa,336,1069.0,1181.0,1142.0
 South Africa,337,1073.0,1191.0,1147.0
 South Africa,338,1078.0,1197.0,1150.0
 South Africa,339,1086.0,1200.0,1154.0
-South Africa,340,1090.0,1207.0,
-South Africa,341,1094.0,1210.0,
-South Africa,342,1097.0,1217.0,
-South Africa,343,1097.0,1218.0,
-South Africa,344,1102.0,1221.0,
-South Africa,345,1105.0,1233.0,
-South Africa,346,1110.0,1236.0,
+South Africa,340,1090.0,1207.0,1156.0
+South Africa,341,1094.0,1210.0,1163.0
+South Africa,342,1097.0,1217.0,1164.0
+South Africa,343,1097.0,1218.0,1170.0
+South Africa,344,1102.0,1221.0,1175.0
+South Africa,345,1105.0,1233.0,1179.0
+South Africa,346,1110.0,1236.0,1183.0
 South Africa,347,1113.0,1238.0,
 South Africa,348,1114.0,1243.0,
 South Africa,349,1117.0,1251.0,
@@ -45260,13 +45260,13 @@ Spain,336,9580.0,9511.0,8612.0
 Spain,337,9624.0,9560.0,8651.0
 Spain,338,9660.0,9600.0,8680.0
 Spain,339,9685.0,9628.0,8713.0
-Spain,340,9716.0,9661.0,
-Spain,341,9742.0,9695.0,
-Spain,342,9773.0,9737.0,
-Spain,343,9793.0,9776.0,
-Spain,344,9825.0,9821.0,
-Spain,345,9862.0,9863.0,
-Spain,346,9895.0,9903.0,
+Spain,340,9716.0,9661.0,8751.0
+Spain,341,9742.0,9695.0,8786.0
+Spain,342,9773.0,9737.0,8822.0
+Spain,343,9793.0,9776.0,8855.0
+Spain,344,9825.0,9821.0,8887.0
+Spain,345,9862.0,9863.0,8920.0
+Spain,346,9895.0,9903.0,8950.0
 Spain,347,9936.0,9938.0,
 Spain,348,9975.0,9961.0,
 Spain,349,10008.0,9990.0,
@@ -45566,13 +45566,13 @@ Sri Lanka,336,380.0,403.0,484.0
 Sri Lanka,337,381.0,406.0,486.0
 Sri Lanka,338,382.0,408.0,487.0
 Sri Lanka,339,384.0,409.0,489.0
-Sri Lanka,340,386.0,412.0,
-Sri Lanka,341,388.0,413.0,
-Sri Lanka,342,388.0,414.0,
-Sri Lanka,343,389.0,418.0,
-Sri Lanka,344,392.0,420.0,
-Sri Lanka,345,394.0,421.0,
-Sri Lanka,346,395.0,422.0,
+Sri Lanka,340,386.0,412.0,489.0
+Sri Lanka,341,388.0,413.0,491.0
+Sri Lanka,342,388.0,414.0,491.0
+Sri Lanka,343,389.0,418.0,491.0
+Sri Lanka,344,392.0,420.0,491.0
+Sri Lanka,345,394.0,421.0,494.0
+Sri Lanka,346,395.0,422.0,497.0
 Sri Lanka,347,396.0,422.0,
 Sri Lanka,348,398.0,427.0,
 Sri Lanka,349,400.0,427.0,
@@ -45872,13 +45872,13 @@ St.  Kitts and Nevis,336,64.0,55.0,52.0
 St.  Kitts and Nevis,337,64.0,56.0,52.0
 St.  Kitts and Nevis,338,64.0,56.0,52.0
 St.  Kitts and Nevis,339,64.0,56.0,52.0
-St.  Kitts and Nevis,340,65.0,56.0,
-St.  Kitts and Nevis,341,65.0,56.0,
-St.  Kitts and Nevis,342,65.0,56.0,
-St.  Kitts and Nevis,343,65.0,56.0,
-St.  Kitts and Nevis,344,65.0,57.0,
-St.  Kitts and Nevis,345,67.0,57.0,
-St.  Kitts and Nevis,346,67.0,57.0,
+St.  Kitts and Nevis,340,65.0,56.0,53.0
+St.  Kitts and Nevis,341,65.0,56.0,53.0
+St.  Kitts and Nevis,342,65.0,56.0,53.0
+St.  Kitts and Nevis,343,65.0,56.0,53.0
+St.  Kitts and Nevis,344,65.0,57.0,53.0
+St.  Kitts and Nevis,345,67.0,57.0,53.0
+St.  Kitts and Nevis,346,67.0,57.0,53.0
 St.  Kitts and Nevis,347,67.0,57.0,
 St.  Kitts and Nevis,348,67.0,57.0,
 St.  Kitts and Nevis,349,68.0,57.0,
@@ -46178,13 +46178,13 @@ St.  Lucia,336,249.0,257.0,278.0
 St.  Lucia,337,251.0,260.0,279.0
 St.  Lucia,338,253.0,261.0,279.0
 St.  Lucia,339,253.0,263.0,280.0
-St.  Lucia,340,254.0,264.0,
-St.  Lucia,341,256.0,267.0,
-St.  Lucia,342,258.0,267.0,
-St.  Lucia,343,259.0,268.0,
-St.  Lucia,344,260.0,268.0,
-St.  Lucia,345,262.0,268.0,
-St.  Lucia,346,263.0,269.0,
+St.  Lucia,340,254.0,264.0,282.0
+St.  Lucia,341,256.0,267.0,283.0
+St.  Lucia,342,258.0,267.0,285.0
+St.  Lucia,343,259.0,268.0,286.0
+St.  Lucia,344,260.0,268.0,288.0
+St.  Lucia,345,262.0,268.0,289.0
+St.  Lucia,346,263.0,269.0,289.0
 St.  Lucia,347,266.0,270.0,
 St.  Lucia,348,268.0,271.0,
 St.  Lucia,349,269.0,271.0,
@@ -46484,13 +46484,13 @@ St.  Vincent and the Grenadines,336,92.0,111.0,113.0
 St.  Vincent and the Grenadines,337,92.0,111.0,113.0
 St.  Vincent and the Grenadines,338,92.0,111.0,113.0
 St.  Vincent and the Grenadines,339,93.0,112.0,113.0
-St.  Vincent and the Grenadines,340,93.0,112.0,
-St.  Vincent and the Grenadines,341,93.0,113.0,
-St.  Vincent and the Grenadines,342,94.0,113.0,
-St.  Vincent and the Grenadines,343,95.0,113.0,
-St.  Vincent and the Grenadines,344,95.0,113.0,
-St.  Vincent and the Grenadines,345,95.0,113.0,
-St.  Vincent and the Grenadines,346,95.0,113.0,
+St.  Vincent and the Grenadines,340,93.0,112.0,113.0
+St.  Vincent and the Grenadines,341,93.0,113.0,115.0
+St.  Vincent and the Grenadines,342,94.0,113.0,116.0
+St.  Vincent and the Grenadines,343,95.0,113.0,117.0
+St.  Vincent and the Grenadines,344,95.0,113.0,117.0
+St.  Vincent and the Grenadines,345,95.0,113.0,117.0
+St.  Vincent and the Grenadines,346,95.0,113.0,117.0
 St.  Vincent and the Grenadines,347,95.0,113.0,
 St.  Vincent and the Grenadines,348,95.0,113.0,
 St.  Vincent and the Grenadines,349,95.0,113.0,
@@ -46790,13 +46790,13 @@ Sudan,336,113.0,667.0,205.0
 Sudan,337,113.0,667.0,206.0
 Sudan,338,113.0,667.0,206.0
 Sudan,339,113.0,667.0,208.0
-Sudan,340,114.0,667.0,
-Sudan,341,115.0,667.0,
-Sudan,342,116.0,668.0,
-Sudan,343,116.0,668.0,
-Sudan,344,116.0,668.0,
-Sudan,345,116.0,668.0,
-Sudan,346,117.0,668.0,
+Sudan,340,114.0,667.0,208.0
+Sudan,341,115.0,667.0,208.0
+Sudan,342,116.0,668.0,209.0
+Sudan,343,116.0,668.0,209.0
+Sudan,344,116.0,668.0,209.0
+Sudan,345,116.0,668.0,210.0
+Sudan,346,117.0,668.0,213.0
 Sudan,347,117.0,668.0,
 Sudan,348,118.0,668.0,
 Sudan,349,118.0,668.0,
@@ -47096,13 +47096,13 @@ Suriname,336,132.0,103.0,111.0
 Suriname,337,132.0,104.0,112.0
 Suriname,338,132.0,105.0,112.0
 Suriname,339,132.0,105.0,112.0
-Suriname,340,132.0,105.0,
-Suriname,341,132.0,106.0,
-Suriname,342,132.0,107.0,
-Suriname,343,132.0,107.0,
-Suriname,344,133.0,108.0,
-Suriname,345,133.0,108.0,
-Suriname,346,133.0,109.0,
+Suriname,340,132.0,105.0,112.0
+Suriname,341,132.0,106.0,112.0
+Suriname,342,132.0,107.0,113.0
+Suriname,343,132.0,107.0,114.0
+Suriname,344,133.0,108.0,114.0
+Suriname,345,133.0,108.0,114.0
+Suriname,346,133.0,109.0,114.0
 Suriname,347,135.0,110.0,
 Suriname,348,135.0,110.0,
 Suriname,349,135.0,112.0,
@@ -47402,13 +47402,13 @@ Sweden,336,4381.0,4128.0,3944.0
 Sweden,337,4404.0,4148.0,3956.0
 Sweden,338,4417.0,4160.0,3969.0
 Sweden,339,4432.0,4179.0,3986.0
-Sweden,340,4449.0,4196.0,
-Sweden,341,4465.0,4212.0,
-Sweden,342,4484.0,4228.0,
-Sweden,343,4495.0,4242.0,
-Sweden,344,4510.0,4263.0,
-Sweden,345,4520.0,4277.0,
-Sweden,346,4536.0,4290.0,
+Sweden,340,4449.0,4196.0,4002.0
+Sweden,341,4465.0,4212.0,4014.0
+Sweden,342,4484.0,4228.0,4034.0
+Sweden,343,4495.0,4242.0,4049.0
+Sweden,344,4510.0,4263.0,4064.0
+Sweden,345,4520.0,4277.0,4077.0
+Sweden,346,4536.0,4290.0,4097.0
 Sweden,347,4549.0,4308.0,
 Sweden,348,4562.0,4323.0,
 Sweden,349,4576.0,4333.0,
@@ -47708,13 +47708,13 @@ Syria,336,0.0,19.0,21.0
 Syria,337,0.0,19.0,21.0
 Syria,338,0.0,19.0,21.0
 Syria,339,0.0,19.0,21.0
-Syria,340,0.0,19.0,
-Syria,341,0.0,19.0,
-Syria,342,0.0,19.0,
-Syria,343,0.0,19.0,
-Syria,344,0.0,19.0,
-Syria,345,0.0,19.0,
-Syria,346,0.0,19.0,
+Syria,340,0.0,19.0,21.0
+Syria,341,0.0,19.0,21.0
+Syria,342,0.0,19.0,21.0
+Syria,343,0.0,19.0,21.0
+Syria,344,0.0,19.0,21.0
+Syria,345,0.0,19.0,21.0
+Syria,346,0.0,19.0,21.0
 Syria,347,0.0,19.0,
 Syria,348,0.0,19.0,
 Syria,349,0.0,19.0,
@@ -48014,13 +48014,13 @@ São Tomé and Príncipe,336,6.0,5.0,5.0
 São Tomé and Príncipe,337,6.0,5.0,5.0
 São Tomé and Príncipe,338,6.0,5.0,5.0
 São Tomé and Príncipe,339,6.0,5.0,5.0
-São Tomé and Príncipe,340,6.0,5.0,
-São Tomé and Príncipe,341,6.0,5.0,
-São Tomé and Príncipe,342,6.0,5.0,
-São Tomé and Príncipe,343,6.0,5.0,
-São Tomé and Príncipe,344,6.0,5.0,
-São Tomé and Príncipe,345,7.0,6.0,
-São Tomé and Príncipe,346,7.0,6.0,
+São Tomé and Príncipe,340,6.0,5.0,5.0
+São Tomé and Príncipe,341,6.0,5.0,5.0
+São Tomé and Príncipe,342,6.0,5.0,5.0
+São Tomé and Príncipe,343,6.0,5.0,5.0
+São Tomé and Príncipe,344,6.0,5.0,5.0
+São Tomé and Príncipe,345,7.0,6.0,5.0
+São Tomé and Príncipe,346,7.0,6.0,5.0
 São Tomé and Príncipe,347,7.0,6.0,
 São Tomé and Príncipe,348,7.0,6.0,
 São Tomé and Príncipe,349,7.0,6.0,
@@ -48320,13 +48320,13 @@ Taiwan Province of China,336,3774.0,3144.0,3126.0
 Taiwan Province of China,337,3784.0,3157.0,3140.0
 Taiwan Province of China,338,3789.0,3164.0,3156.0
 Taiwan Province of China,339,3796.0,3172.0,3168.0
-Taiwan Province of China,340,3809.0,3188.0,
-Taiwan Province of China,341,3814.0,3200.0,
-Taiwan Province of China,342,3820.0,3213.0,
-Taiwan Province of China,343,3836.0,3220.0,
-Taiwan Province of China,344,3851.0,3225.0,
-Taiwan Province of China,345,3862.0,3232.0,
-Taiwan Province of China,346,3869.0,3240.0,
+Taiwan Province of China,340,3809.0,3188.0,3178.0
+Taiwan Province of China,341,3814.0,3200.0,3192.0
+Taiwan Province of China,342,3820.0,3213.0,3205.0
+Taiwan Province of China,343,3836.0,3220.0,3218.0
+Taiwan Province of China,344,3851.0,3225.0,3232.0
+Taiwan Province of China,345,3862.0,3232.0,3243.0
+Taiwan Province of China,346,3869.0,3240.0,3252.0
 Taiwan Province of China,347,3885.0,3251.0,
 Taiwan Province of China,348,3898.0,3264.0,
 Taiwan Province of China,349,3907.0,3271.0,
@@ -48626,13 +48626,13 @@ Tanzania,336,298.0,264.0,233.0
 Tanzania,337,298.0,266.0,234.0
 Tanzania,338,298.0,266.0,235.0
 Tanzania,339,298.0,268.0,235.0
-Tanzania,340,299.0,268.0,
-Tanzania,341,302.0,269.0,
-Tanzania,342,302.0,270.0,
-Tanzania,343,304.0,270.0,
-Tanzania,344,305.0,271.0,
-Tanzania,345,306.0,271.0,
-Tanzania,346,306.0,271.0,
+Tanzania,340,299.0,268.0,235.0
+Tanzania,341,302.0,269.0,238.0
+Tanzania,342,302.0,270.0,239.0
+Tanzania,343,304.0,270.0,242.0
+Tanzania,344,305.0,271.0,243.0
+Tanzania,345,306.0,271.0,245.0
+Tanzania,346,306.0,271.0,245.0
 Tanzania,347,307.0,273.0,
 Tanzania,348,308.0,275.0,
 Tanzania,349,310.0,275.0,
@@ -48932,13 +48932,13 @@ Thailand,336,11572.0,10604.0,10517.0
 Thailand,337,11617.0,10659.0,10553.0
 Thailand,338,11672.0,10702.0,10589.0
 Thailand,339,11715.0,10734.0,10630.0
-Thailand,340,11748.0,10774.0,
-Thailand,341,11795.0,10814.0,
-Thailand,342,11838.0,10861.0,
-Thailand,343,11878.0,10895.0,
-Thailand,344,11934.0,10937.0,
-Thailand,345,11979.0,10968.0,
-Thailand,346,12020.0,11011.0,
+Thailand,340,11748.0,10774.0,10664.0
+Thailand,341,11795.0,10814.0,10704.0
+Thailand,342,11838.0,10861.0,10745.0
+Thailand,343,11878.0,10895.0,10783.0
+Thailand,344,11934.0,10937.0,10827.0
+Thailand,345,11979.0,10968.0,10862.0
+Thailand,346,12020.0,11011.0,10897.0
 Thailand,347,12058.0,11046.0,
 Thailand,348,12095.0,11084.0,
 Thailand,349,12144.0,11113.0,
@@ -49238,13 +49238,13 @@ The Bahamas,336,317.0,256.0,400.0
 The Bahamas,337,320.0,257.0,402.0
 The Bahamas,338,322.0,260.0,404.0
 The Bahamas,339,322.0,260.0,405.0
-The Bahamas,340,324.0,261.0,
-The Bahamas,341,325.0,264.0,
-The Bahamas,342,325.0,265.0,
-The Bahamas,343,326.0,267.0,
-The Bahamas,344,326.0,267.0,
-The Bahamas,345,326.0,268.0,
-The Bahamas,346,327.0,268.0,
+The Bahamas,340,324.0,261.0,406.0
+The Bahamas,341,325.0,264.0,407.0
+The Bahamas,342,325.0,265.0,412.0
+The Bahamas,343,326.0,267.0,413.0
+The Bahamas,344,326.0,267.0,413.0
+The Bahamas,345,326.0,268.0,417.0
+The Bahamas,346,327.0,268.0,418.0
 The Bahamas,347,329.0,270.0,
 The Bahamas,348,330.0,271.0,
 The Bahamas,349,330.0,271.0,
@@ -49544,13 +49544,13 @@ The Gambia,336,25.0,3.0,0.0
 The Gambia,337,25.0,3.0,0.0
 The Gambia,338,25.0,3.0,0.0
 The Gambia,339,25.0,3.0,0.0
-The Gambia,340,25.0,3.0,
-The Gambia,341,25.0,3.0,
-The Gambia,342,25.0,3.0,
-The Gambia,343,25.0,3.0,
-The Gambia,344,25.0,3.0,
-The Gambia,345,25.0,3.0,
-The Gambia,346,25.0,3.0,
+The Gambia,340,25.0,3.0,0.0
+The Gambia,341,25.0,3.0,0.0
+The Gambia,342,25.0,3.0,0.0
+The Gambia,343,25.0,3.0,0.0
+The Gambia,344,25.0,3.0,0.0
+The Gambia,345,25.0,3.0,0.0
+The Gambia,346,25.0,3.0,0.0
 The Gambia,347,26.0,3.0,
 The Gambia,348,26.0,3.0,
 The Gambia,349,26.0,3.0,
@@ -49850,13 +49850,13 @@ The Netherlands,336,22495.0,21992.0,20374.0
 The Netherlands,337,22580.0,22104.0,20445.0
 The Netherlands,338,22669.0,22189.0,20530.0
 The Netherlands,339,22747.0,22267.0,20608.0
-The Netherlands,340,22845.0,22342.0,
-The Netherlands,341,22909.0,22416.0,
-The Netherlands,342,22989.0,22490.0,
-The Netherlands,343,23052.0,22559.0,
-The Netherlands,344,23111.0,22638.0,
-The Netherlands,345,23182.0,22722.0,
-The Netherlands,346,23269.0,22799.0,
+The Netherlands,340,22845.0,22342.0,20693.0
+The Netherlands,341,22909.0,22416.0,20751.0
+The Netherlands,342,22989.0,22490.0,20839.0
+The Netherlands,343,23052.0,22559.0,20913.0
+The Netherlands,344,23111.0,22638.0,20974.0
+The Netherlands,345,23182.0,22722.0,21061.0
+The Netherlands,346,23269.0,22799.0,21128.0
 The Netherlands,347,23354.0,22881.0,
 The Netherlands,348,23433.0,22972.0,
 The Netherlands,349,23518.0,23040.0,
@@ -50156,13 +50156,13 @@ Timor-Leste,336,19.0,21.0,17.0
 Timor-Leste,337,19.0,21.0,17.0
 Timor-Leste,338,19.0,21.0,17.0
 Timor-Leste,339,19.0,21.0,17.0
-Timor-Leste,340,19.0,21.0,
-Timor-Leste,341,19.0,21.0,
-Timor-Leste,342,19.0,21.0,
-Timor-Leste,343,19.0,21.0,
-Timor-Leste,344,19.0,21.0,
-Timor-Leste,345,19.0,21.0,
-Timor-Leste,346,19.0,21.0,
+Timor-Leste,340,19.0,21.0,18.0
+Timor-Leste,341,19.0,21.0,18.0
+Timor-Leste,342,19.0,21.0,18.0
+Timor-Leste,343,19.0,21.0,18.0
+Timor-Leste,344,19.0,21.0,18.0
+Timor-Leste,345,19.0,21.0,18.0
+Timor-Leste,346,19.0,21.0,19.0
 Timor-Leste,347,19.0,21.0,
 Timor-Leste,348,19.0,21.0,
 Timor-Leste,349,19.0,21.0,
@@ -50462,13 +50462,13 @@ Togo,336,134.0,140.0,121.0
 Togo,337,134.0,142.0,122.0
 Togo,338,134.0,142.0,122.0
 Togo,339,134.0,143.0,122.0
-Togo,340,134.0,144.0,
-Togo,341,135.0,144.0,
-Togo,342,136.0,145.0,
-Togo,343,137.0,146.0,
-Togo,344,138.0,147.0,
-Togo,345,138.0,147.0,
-Togo,346,139.0,147.0,
+Togo,340,134.0,144.0,122.0
+Togo,341,135.0,144.0,124.0
+Togo,342,136.0,145.0,124.0
+Togo,343,137.0,146.0,124.0
+Togo,344,138.0,147.0,124.0
+Togo,345,138.0,147.0,125.0
+Togo,346,139.0,147.0,125.0
 Togo,347,139.0,148.0,
 Togo,348,139.0,148.0,
 Togo,349,139.0,148.0,
@@ -50768,13 +50768,13 @@ Tonga,336,40.0,36.0,39.0
 Tonga,337,40.0,36.0,39.0
 Tonga,338,40.0,36.0,40.0
 Tonga,339,40.0,36.0,41.0
-Tonga,340,40.0,36.0,
-Tonga,341,40.0,36.0,
-Tonga,342,40.0,36.0,
-Tonga,343,40.0,36.0,
-Tonga,344,40.0,36.0,
-Tonga,345,41.0,37.0,
-Tonga,346,41.0,37.0,
+Tonga,340,40.0,36.0,41.0
+Tonga,341,40.0,36.0,41.0
+Tonga,342,40.0,36.0,41.0
+Tonga,343,40.0,36.0,41.0
+Tonga,344,40.0,36.0,41.0
+Tonga,345,41.0,37.0,41.0
+Tonga,346,41.0,37.0,42.0
 Tonga,347,41.0,37.0,
 Tonga,348,41.0,37.0,
 Tonga,349,41.0,37.0,
@@ -51074,13 +51074,13 @@ Trinidad and Tobago,336,1036.0,985.0,856.0
 Trinidad and Tobago,337,1039.0,991.0,859.0
 Trinidad and Tobago,338,1042.0,996.0,866.0
 Trinidad and Tobago,339,1045.0,999.0,869.0
-Trinidad and Tobago,340,1049.0,1003.0,
-Trinidad and Tobago,341,1054.0,1007.0,
-Trinidad and Tobago,342,1060.0,1012.0,
-Trinidad and Tobago,343,1062.0,1018.0,
-Trinidad and Tobago,344,1065.0,1022.0,
-Trinidad and Tobago,345,1069.0,1024.0,
-Trinidad and Tobago,346,1072.0,1025.0,
+Trinidad and Tobago,340,1049.0,1003.0,872.0
+Trinidad and Tobago,341,1054.0,1007.0,878.0
+Trinidad and Tobago,342,1060.0,1012.0,881.0
+Trinidad and Tobago,343,1062.0,1018.0,884.0
+Trinidad and Tobago,344,1065.0,1022.0,887.0
+Trinidad and Tobago,345,1069.0,1024.0,891.0
+Trinidad and Tobago,346,1072.0,1025.0,896.0
 Trinidad and Tobago,347,1075.0,1027.0,
 Trinidad and Tobago,348,1078.0,1030.0,
 Trinidad and Tobago,349,1083.0,1033.0,
@@ -51380,13 +51380,13 @@ Tunisia,336,331.0,288.0,322.0
 Tunisia,337,331.0,289.0,323.0
 Tunisia,338,332.0,289.0,324.0
 Tunisia,339,334.0,292.0,326.0
-Tunisia,340,335.0,292.0,
-Tunisia,341,336.0,293.0,
-Tunisia,342,336.0,296.0,
-Tunisia,343,336.0,298.0,
-Tunisia,344,338.0,299.0,
-Tunisia,345,339.0,300.0,
-Tunisia,346,339.0,300.0,
+Tunisia,340,335.0,292.0,326.0
+Tunisia,341,336.0,293.0,328.0
+Tunisia,342,336.0,296.0,329.0
+Tunisia,343,336.0,298.0,330.0
+Tunisia,344,338.0,299.0,333.0
+Tunisia,345,339.0,300.0,335.0
+Tunisia,346,339.0,300.0,335.0
 Tunisia,347,341.0,302.0,
 Tunisia,348,341.0,303.0,
 Tunisia,349,341.0,305.0,
@@ -51686,13 +51686,13 @@ Turkiye,336,0.0,0.0,0.0
 Turkiye,337,0.0,0.0,0.0
 Turkiye,338,0.0,0.0,0.0
 Turkiye,339,0.0,0.0,0.0
-Turkiye,340,0.0,0.0,
-Turkiye,341,0.0,0.0,
-Turkiye,342,0.0,0.0,
-Turkiye,343,0.0,0.0,
-Turkiye,344,0.0,0.0,
-Turkiye,345,0.0,0.0,
-Turkiye,346,0.0,0.0,
+Turkiye,340,0.0,0.0,0.0
+Turkiye,341,0.0,0.0,0.0
+Turkiye,342,0.0,0.0,0.0
+Turkiye,343,0.0,0.0,0.0
+Turkiye,344,0.0,0.0,0.0
+Turkiye,345,0.0,0.0,0.0
+Turkiye,346,0.0,0.0,0.0
 Turkiye,347,0.0,0.0,
 Turkiye,348,0.0,0.0,
 Turkiye,349,0.0,0.0,
@@ -51992,13 +51992,13 @@ Turkmenistan,336,180.0,167.0,198.0
 Turkmenistan,337,181.0,167.0,200.0
 Turkmenistan,338,181.0,168.0,201.0
 Turkmenistan,339,181.0,168.0,201.0
-Turkmenistan,340,182.0,169.0,
-Turkmenistan,341,183.0,169.0,
-Turkmenistan,342,184.0,169.0,
-Turkmenistan,343,184.0,169.0,
-Turkmenistan,344,184.0,169.0,
-Turkmenistan,345,184.0,169.0,
-Turkmenistan,346,184.0,169.0,
+Turkmenistan,340,182.0,169.0,202.0
+Turkmenistan,341,183.0,169.0,202.0
+Turkmenistan,342,184.0,169.0,202.0
+Turkmenistan,343,184.0,169.0,203.0
+Turkmenistan,344,184.0,169.0,203.0
+Turkmenistan,345,184.0,169.0,203.0
+Turkmenistan,346,184.0,169.0,203.0
 Turkmenistan,347,184.0,169.0,
 Turkmenistan,348,184.0,169.0,
 Turkmenistan,349,185.0,169.0,
@@ -52298,13 +52298,13 @@ Turks and Caicos Islands,336,50.0,44.0,52.0
 Turks and Caicos Islands,337,51.0,44.0,52.0
 Turks and Caicos Islands,338,51.0,44.0,52.0
 Turks and Caicos Islands,339,51.0,44.0,52.0
-Turks and Caicos Islands,340,51.0,44.0,
-Turks and Caicos Islands,341,51.0,44.0,
-Turks and Caicos Islands,342,51.0,44.0,
-Turks and Caicos Islands,343,51.0,44.0,
-Turks and Caicos Islands,344,51.0,44.0,
-Turks and Caicos Islands,345,51.0,44.0,
-Turks and Caicos Islands,346,51.0,44.0,
+Turks and Caicos Islands,340,51.0,44.0,52.0
+Turks and Caicos Islands,341,51.0,44.0,52.0
+Turks and Caicos Islands,342,51.0,44.0,53.0
+Turks and Caicos Islands,343,51.0,44.0,53.0
+Turks and Caicos Islands,344,51.0,44.0,53.0
+Turks and Caicos Islands,345,51.0,44.0,53.0
+Turks and Caicos Islands,346,51.0,44.0,55.0
 Turks and Caicos Islands,347,52.0,44.0,
 Turks and Caicos Islands,348,52.0,44.0,
 Turks and Caicos Islands,349,52.0,44.0,
@@ -52604,13 +52604,13 @@ Tuvalu,336,7.0,6.0,10.0
 Tuvalu,337,7.0,6.0,10.0
 Tuvalu,338,7.0,6.0,10.0
 Tuvalu,339,7.0,6.0,10.0
-Tuvalu,340,7.0,6.0,
-Tuvalu,341,7.0,6.0,
-Tuvalu,342,7.0,6.0,
-Tuvalu,343,7.0,6.0,
-Tuvalu,344,7.0,6.0,
-Tuvalu,345,7.0,6.0,
-Tuvalu,346,7.0,6.0,
+Tuvalu,340,7.0,6.0,10.0
+Tuvalu,341,7.0,6.0,10.0
+Tuvalu,342,7.0,6.0,10.0
+Tuvalu,343,7.0,6.0,11.0
+Tuvalu,344,7.0,6.0,11.0
+Tuvalu,345,7.0,6.0,11.0
+Tuvalu,346,7.0,6.0,11.0
 Tuvalu,347,7.0,6.0,
 Tuvalu,348,7.0,6.0,
 Tuvalu,349,7.0,6.0,
@@ -52910,13 +52910,13 @@ Türkiye,336,9261.0,7758.0,7797.0
 Türkiye,337,9313.0,7809.0,7831.0
 Türkiye,338,9337.0,7846.0,7855.0
 Türkiye,339,9372.0,7881.0,7887.0
-Türkiye,340,9396.0,7929.0,
-Türkiye,341,9429.0,7977.0,
-Türkiye,342,9457.0,8001.0,
-Türkiye,343,9475.0,8036.0,
-Türkiye,344,9514.0,8074.0,
-Türkiye,345,9537.0,8109.0,
-Türkiye,346,9564.0,8143.0,
+Türkiye,340,9396.0,7929.0,7914.0
+Türkiye,341,9429.0,7977.0,7928.0
+Türkiye,342,9457.0,8001.0,7966.0
+Türkiye,343,9475.0,8036.0,7999.0
+Türkiye,344,9514.0,8074.0,8024.0
+Türkiye,345,9537.0,8109.0,8056.0
+Türkiye,346,9564.0,8143.0,8108.0
 Türkiye,347,9590.0,8176.0,
 Türkiye,348,9619.0,8212.0,
 Türkiye,349,9659.0,8250.0,
@@ -53216,13 +53216,13 @@ Ukraine,336,392.0,880.0,54.0
 Ukraine,337,392.0,880.0,54.0
 Ukraine,338,392.0,883.0,54.0
 Ukraine,339,392.0,883.0,54.0
-Ukraine,340,399.0,885.0,
-Ukraine,341,402.0,887.0,
-Ukraine,342,402.0,887.0,
-Ukraine,343,403.0,887.0,
-Ukraine,344,406.0,887.0,
-Ukraine,345,407.0,887.0,
-Ukraine,346,413.0,887.0,
+Ukraine,340,399.0,885.0,54.0
+Ukraine,341,402.0,887.0,54.0
+Ukraine,342,402.0,887.0,54.0
+Ukraine,343,403.0,887.0,54.0
+Ukraine,344,406.0,887.0,54.0
+Ukraine,345,407.0,887.0,54.0
+Ukraine,346,413.0,887.0,54.0
 Ukraine,347,413.0,888.0,
 Ukraine,348,416.0,888.0,
 Ukraine,349,423.0,888.0,
@@ -53522,13 +53522,13 @@ United Arab Emirates,336,6804.0,6510.0,1881.0
 United Arab Emirates,337,6830.0,6540.0,1895.0
 United Arab Emirates,338,6845.0,6560.0,1902.0
 United Arab Emirates,339,6866.0,6587.0,1911.0
-United Arab Emirates,340,6894.0,6617.0,
-United Arab Emirates,341,6913.0,6651.0,
-United Arab Emirates,342,6934.0,6671.0,
-United Arab Emirates,343,6954.0,6698.0,
-United Arab Emirates,344,6970.0,6711.0,
-United Arab Emirates,345,6994.0,6740.0,
-United Arab Emirates,346,7015.0,6765.0,
+United Arab Emirates,340,6894.0,6617.0,1918.0
+United Arab Emirates,341,6913.0,6651.0,1919.0
+United Arab Emirates,342,6934.0,6671.0,1926.0
+United Arab Emirates,343,6954.0,6698.0,1932.0
+United Arab Emirates,344,6970.0,6711.0,1936.0
+United Arab Emirates,345,6994.0,6740.0,1949.0
+United Arab Emirates,346,7015.0,6765.0,1956.0
 United Arab Emirates,347,7039.0,6781.0,
 United Arab Emirates,348,7060.0,6803.0,
 United Arab Emirates,349,7078.0,6827.0,
@@ -53828,13 +53828,13 @@ United Kingdom,336,8682.0,8137.0,6902.0
 United Kingdom,337,8718.0,8178.0,6931.0
 United Kingdom,338,8752.0,8206.0,6961.0
 United Kingdom,339,8778.0,8232.0,6991.0
-United Kingdom,340,8815.0,8263.0,
-United Kingdom,341,8841.0,8288.0,
-United Kingdom,342,8849.0,8313.0,
-United Kingdom,343,8856.0,8348.0,
-United Kingdom,344,8886.0,8366.0,
-United Kingdom,345,8911.0,8393.0,
-United Kingdom,346,8951.0,8424.0,
+United Kingdom,340,8815.0,8263.0,7024.0
+United Kingdom,341,8841.0,8288.0,7040.0
+United Kingdom,342,8849.0,8313.0,7073.0
+United Kingdom,343,8856.0,8348.0,7112.0
+United Kingdom,344,8886.0,8366.0,7136.0
+United Kingdom,345,8911.0,8393.0,7162.0
+United Kingdom,346,8951.0,8424.0,7193.0
 United Kingdom,347,8989.0,8450.0,
 United Kingdom,348,9024.0,8480.0,
 United Kingdom,349,9057.0,8508.0,
@@ -54134,13 +54134,13 @@ United States,336,18860.0,18134.0,18041.0
 United States,337,18935.0,18222.0,18114.0
 United States,338,19001.0,18290.0,18186.0
 United States,339,19077.0,18366.0,18252.0
-United States,340,19133.0,18427.0,
-United States,341,19209.0,18486.0,
-United States,342,19263.0,18535.0,
-United States,343,19322.0,18616.0,
-United States,344,19389.0,18687.0,
-United States,345,19455.0,18769.0,
-United States,346,19528.0,18834.0,
+United States,340,19133.0,18427.0,18293.0
+United States,341,19209.0,18486.0,18349.0
+United States,342,19263.0,18535.0,18430.0
+United States,343,19322.0,18616.0,18498.0
+United States,344,19389.0,18687.0,18571.0
+United States,345,19455.0,18769.0,18631.0
+United States,346,19528.0,18834.0,18695.0
 United States,347,19590.0,18887.0,
 United States,348,19665.0,18944.0,
 United States,349,19739.0,19020.0,
@@ -54440,13 +54440,13 @@ United States Virgin Islands,336,591.0,425.0,505.0
 United States Virgin Islands,337,594.0,429.0,507.0
 United States Virgin Islands,338,596.0,430.0,508.0
 United States Virgin Islands,339,599.0,432.0,512.0
-United States Virgin Islands,340,602.0,433.0,
-United States Virgin Islands,341,602.0,437.0,
-United States Virgin Islands,342,604.0,437.0,
-United States Virgin Islands,343,606.0,437.0,
-United States Virgin Islands,344,607.0,438.0,
-United States Virgin Islands,345,610.0,440.0,
-United States Virgin Islands,346,611.0,442.0,
+United States Virgin Islands,340,602.0,433.0,514.0
+United States Virgin Islands,341,602.0,437.0,516.0
+United States Virgin Islands,342,604.0,437.0,517.0
+United States Virgin Islands,343,606.0,437.0,520.0
+United States Virgin Islands,344,607.0,438.0,523.0
+United States Virgin Islands,345,610.0,440.0,525.0
+United States Virgin Islands,346,611.0,442.0,527.0
 United States Virgin Islands,347,613.0,444.0,
 United States Virgin Islands,348,616.0,446.0,
 United States Virgin Islands,349,617.0,447.0,
@@ -54746,13 +54746,13 @@ Uruguay,336,170.0,185.0,153.0
 Uruguay,337,170.0,185.0,154.0
 Uruguay,338,171.0,185.0,154.0
 Uruguay,339,173.0,186.0,154.0
-Uruguay,340,173.0,186.0,
-Uruguay,341,174.0,187.0,
-Uruguay,342,174.0,188.0,
-Uruguay,343,175.0,188.0,
-Uruguay,344,175.0,188.0,
-Uruguay,345,175.0,188.0,
-Uruguay,346,175.0,188.0,
+Uruguay,340,173.0,186.0,154.0
+Uruguay,341,174.0,187.0,155.0
+Uruguay,342,174.0,188.0,155.0
+Uruguay,343,175.0,188.0,156.0
+Uruguay,344,175.0,188.0,157.0
+Uruguay,345,175.0,188.0,157.0
+Uruguay,346,175.0,188.0,157.0
 Uruguay,347,175.0,188.0,
 Uruguay,348,175.0,188.0,
 Uruguay,349,175.0,188.0,
@@ -55052,13 +55052,13 @@ Vanuatu,336,22.0,21.0,18.0
 Vanuatu,337,23.0,21.0,19.0
 Vanuatu,338,24.0,22.0,19.0
 Vanuatu,339,24.0,22.0,19.0
-Vanuatu,340,24.0,23.0,
-Vanuatu,341,24.0,23.0,
-Vanuatu,342,24.0,23.0,
-Vanuatu,343,24.0,23.0,
-Vanuatu,344,24.0,23.0,
-Vanuatu,345,24.0,23.0,
-Vanuatu,346,24.0,23.0,
+Vanuatu,340,24.0,23.0,19.0
+Vanuatu,341,24.0,23.0,19.0
+Vanuatu,342,24.0,23.0,19.0
+Vanuatu,343,24.0,23.0,20.0
+Vanuatu,344,24.0,23.0,20.0
+Vanuatu,345,24.0,23.0,20.0
+Vanuatu,346,24.0,23.0,20.0
 Vanuatu,347,24.0,23.0,
 Vanuatu,348,24.0,23.0,
 Vanuatu,349,24.0,24.0,
@@ -55358,13 +55358,13 @@ Venezuela,336,820.0,751.0,916.0
 Venezuela,337,824.0,756.0,919.0
 Venezuela,338,825.0,762.0,922.0
 Venezuela,339,825.0,764.0,925.0
-Venezuela,340,827.0,766.0,
-Venezuela,341,830.0,768.0,
-Venezuela,342,834.0,770.0,
-Venezuela,343,838.0,772.0,
-Venezuela,344,843.0,775.0,
-Venezuela,345,847.0,778.0,
-Venezuela,346,850.0,781.0,
+Venezuela,340,827.0,766.0,927.0
+Venezuela,341,830.0,768.0,933.0
+Venezuela,342,834.0,770.0,938.0
+Venezuela,343,838.0,772.0,939.0
+Venezuela,344,843.0,775.0,942.0
+Venezuela,345,847.0,778.0,946.0
+Venezuela,346,850.0,781.0,949.0
 Venezuela,347,852.0,782.0,
 Venezuela,348,855.0,788.0,
 Venezuela,349,856.0,789.0,
@@ -55664,13 +55664,13 @@ Vietnam,336,5549.0,5747.0,5694.0
 Vietnam,337,5569.0,5774.0,5724.0
 Vietnam,338,5594.0,5797.0,5746.0
 Vietnam,339,5615.0,5811.0,5772.0
-Vietnam,340,5638.0,5834.0,
-Vietnam,341,5657.0,5856.0,
-Vietnam,342,5671.0,5876.0,
-Vietnam,343,5692.0,5895.0,
-Vietnam,344,5713.0,5917.0,
-Vietnam,345,5732.0,5942.0,
-Vietnam,346,5747.0,5964.0,
+Vietnam,340,5638.0,5834.0,5789.0
+Vietnam,341,5657.0,5856.0,5816.0
+Vietnam,342,5671.0,5876.0,5843.0
+Vietnam,343,5692.0,5895.0,5866.0
+Vietnam,344,5713.0,5917.0,5901.0
+Vietnam,345,5732.0,5942.0,5919.0
+Vietnam,346,5747.0,5964.0,5949.0
 Vietnam,347,5767.0,5983.0,
 Vietnam,348,5788.0,6001.0,
 Vietnam,349,5805.0,6026.0,
@@ -55970,13 +55970,13 @@ Yemen,336,145.0,87.0,50.0
 Yemen,337,145.0,87.0,50.0
 Yemen,338,145.0,87.0,50.0
 Yemen,339,145.0,88.0,50.0
-Yemen,340,146.0,88.0,
-Yemen,341,146.0,88.0,
-Yemen,342,147.0,88.0,
-Yemen,343,149.0,88.0,
-Yemen,344,151.0,88.0,
-Yemen,345,152.0,88.0,
-Yemen,346,152.0,88.0,
+Yemen,340,146.0,88.0,50.0
+Yemen,341,146.0,88.0,50.0
+Yemen,342,147.0,88.0,50.0
+Yemen,343,149.0,88.0,50.0
+Yemen,344,151.0,88.0,50.0
+Yemen,345,152.0,88.0,50.0
+Yemen,346,152.0,88.0,50.0
 Yemen,347,152.0,88.0,
 Yemen,348,155.0,88.0,
 Yemen,349,157.0,88.0,
